@@ -12,13 +12,11 @@
     "resources": {
       "hitPoints": {
         "value": 0,
-        "max": 5,
-        "isReversed": true
+        "max": 5
       },
       "stress": {
         "value": 0,
-        "max": 2,
-        "isReversed": true
+        "max": 2
       }
     },
     "motivesAndTactics": "Arrest, close gates, make it through the day, pin down",
@@ -36,41 +34,15 @@
     },
     "type": "standard",
     "notes": "",
-    "hordeHp": 1,
     "experiences": {
       "ptgh1mGd4XGIjaAO": {
         "name": "Local Knowledge",
-        "value": 3
-      }
-    },
-    "bonuses": {
-      "roll": {
-        "attack": {
-          "bonus": 0,
-          "dice": []
-        },
-        "action": {
-          "bonus": 0,
-          "dice": []
-        },
-        "reaction": {
-          "bonus": 0,
-          "dice": []
-        }
-      },
-      "damage": {
-        "physical": {
-          "bonus": 0,
-          "dice": []
-        },
-        "magical": {
-          "bonus": 0,
-          "dice": []
-        }
+        "value": 3,
+        "description": ""
       }
     },
     "tier": 1,
-    "description": "<p>An armored guard bearing a sword and shield painted in the settlement’s colors.</p>",
+    "description": "<p>An armored guard bearing a sword and shield painted in the settlement's colors.</p>",
     "attack": {
       "roll": {
         "bonus": 1,
@@ -90,45 +62,53 @@
       "name": "Longsword",
       "img": "icons/weapons/swords/sword-guard.webp",
       "damage": {
-        "parts": [
-          {
-            "value": {
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              },
-              "dice": "d6",
-              "bonus": 1,
-              "multiplier": "flat",
-              "flatMultiplier": 1
+        "main": {
+          "value": {
+            "custom": {
+              "enabled": false,
+              "formula": ""
             },
-            "applyTo": "hitPoints",
-            "type": [
-              "physical"
-            ],
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+            "dice": "d6",
+            "bonus": 1,
+            "multiplier": "flat",
+            "flatMultiplier": 1
+          },
+          "applyTo": "hitPoints",
+          "type": [
+            "physical"
+          ],
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "fullRestore": false,
+          "itemId": null
+        },
+        "resources": {}
       },
-      "_id": "UJZZrrSXxdw7XUto",
-      "systemPath": "actions",
       "type": "attack",
+      "range": "melee",
+      "chatDisplay": false,
+      "_id": "Q8oyDdZs8CNheZ4q",
+      "systemPath": "actions",
+      "baseAction": false,
       "description": "",
-      "chatDisplay": true,
+      "originItem": {
+        "type": "itemCollection"
+      },
       "actionType": "action",
+      "triggers": [],
+      "areas": [],
       "cost": [],
       "uses": {
         "value": null,
@@ -145,40 +125,28 @@
         "trait": null,
         "difficulty": null,
         "damageMod": "none"
-      },
-      "baseAction": false,
-      "originItem": {
-        "type": "itemCollection"
       }
     },
-    "attribution": {},
-    "size": "custom",
+    "attribution": {
+      "source": "Daggerheart Core Rulebook",
+      "page": null,
+      "artist": "",
+      "srd": true
+    },
+    "size": "medium",
+    "advantageSources": [],
+    "disadvantageSources": [],
     "criticalThreshold": 20,
-    "rules": {
-      "conditionImmunities": {
-        "hidden": false,
-        "restrained": false,
-        "vulnerable": false
-      },
-      "damageReduction": {
-        "thresholdImmunities": {
-          "minor": false
-        },
-        "reduceSeverity": {
-          "magical": 0,
-          "physical": 0
-        }
-      }
-    }
+    "typeData": null
   },
   "flags": {},
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.4.4",
+    "systemVersion": "2.14.1",
     "createdTime": 1754832535537,
     "modifiedTime": 1767898167816,
     "lastModifiedBy": "YUtlcC1DVzkirPaJ"
@@ -285,14 +253,14 @@
       "_id": "qEn4baWgkjKtmILp",
       "img": "icons/equipment/shield/shield-round-boss-wood-brown.webp",
       "system": {
-        "description": "<p>A creature who tries to move within Very Close range of the Guard must succeed on an Agility Roll. If additional Bladed Guards are standing in a line alongside the f i rst, and each is within Melee range of another guard in the line, the Diffi  culty increases by the total number of guards in that line.</p>",
+        "description": "<p>A creature who tries to move within Very Close range of the @Lookup[@name] must succeed on an Agility Roll. If additional @Lookup[@name]s are standing in a line alongside the first, and each is within Melee range of another guard in the line, the Difficulty increases by the total number of guards in that line.</p>",
         "resource": null,
         "actions": {
           "3lbeEeJdjzPn0MoG": {
             "type": "attack",
             "_id": "3lbeEeJdjzPn0MoG",
             "systemPath": "actions",
-            "description": "<p>A creature who tries to move within Very Close range of the Guard must succeed on an Agility Roll. If additional Bladed Guards are standing in a line alongside the first, and each is within Melee range of another guard in the line, the Difficulty increases by the total number of guards in that line.</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "passive",
             "cost": [],
@@ -303,9 +271,8 @@
               "consumeOnSuccess": false
             },
             "damage": {
-              "parts": [],
-              "includeBase": false,
-              "direct": false
+              "main": null,
+              "resources": {}
             },
             "target": {
               "type": "any",
@@ -338,29 +305,23 @@
             "baseAction": false,
             "originItem": {
               "type": "itemCollection"
-            }
+            },
+            "triggers": [],
+            "areas": []
           }
         },
-        "originItemType": null,
         "attribution": {},
-        "multiclassOrigin": false,
-        "featureForm": "passive"
+        "gmNotes": "",
+        "featureForm": "passive",
+        "granter": null,
+        "actorResources": []
       },
       "effects": [],
       "folder": null,
       "sort": 0,
       "flags": {},
       "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "daggerheart",
-        "systemVersion": "1.0.0",
-        "lastModifiedBy": null
-      },
-      "ownership": {
-        "default": 0
+        "compendiumSource": null
       },
       "_key": "!actors.items!tZwu0fw2WMTLApo7.qEn4baWgkjKtmILp"
     },
@@ -377,10 +338,19 @@
             "type": "attack",
             "_id": "TK5R00afB1RIA6gp",
             "systemPath": "actions",
-            "description": "<p>Make an attack against a target within Very Close range. On a success, <strong>mark a Stress</strong> to Restrain the target until they break free with a successful attack, Finesse Roll, or Strength Roll.</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
-            "cost": [],
+            "cost": [
+              {
+                "consumeOnSuccess": true,
+                "scalable": false,
+                "key": "stress",
+                "value": 1,
+                "itemId": null,
+                "step": null
+              }
+            ],
             "uses": {
               "value": null,
               "max": "",
@@ -388,9 +358,8 @@
               "consumeOnSuccess": false
             },
             "damage": {
-              "parts": [],
-              "includeBase": false,
-              "direct": false
+              "main": null,
+              "resources": {}
             },
             "target": {
               "type": "any",
@@ -428,40 +397,41 @@
             "baseAction": false,
             "originItem": {
               "type": "itemCollection"
-            }
+            },
+            "triggers": [],
+            "areas": []
           }
         },
-        "originItemType": null,
         "featureForm": "action",
         "attribution": {},
-        "multiclassOrigin": false
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": []
       },
       "effects": [
         {
           "name": "Detain",
           "img": "icons/commodities/metal/chain-silver.webp",
-          "origin": "Compendium.daggerheart.adversaries.Actor.B4LZcGuBAHzyVdzy.Item.9gizFt9ovKL05DXu",
           "transfer": false,
           "_id": "LmzztuktRkwOCy1a",
           "type": "base",
           "system": {
-            "rangeDependence": {
-              "enabled": false,
-              "type": "withinRange",
-              "target": "hostile",
-              "range": "melee"
-            }
+            "changes": [],
+            "duration": {
+              "type": "temporary",
+              "description": "<p>Until you break free with a successful attack, Finesse Roll, or Strength Roll.</p>"
+            },
+            "rangeDependence": null,
+            "stacking": null,
+            "targetDispositions": [],
+            "conditionals": []
           },
-          "changes": [],
           "disabled": false,
           "duration": {
-            "startTime": null,
-            "combat": null,
-            "seconds": null,
-            "rounds": null,
-            "turns": null,
-            "startRound": null,
-            "startTurn": null
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
           },
           "description": "<p>You are <em>Restrained</em> until you break free with a successful attack, Finesse Roll, or Strength Roll.</p>",
           "tint": "#ffffff",
@@ -471,14 +441,18 @@
           "sort": 0,
           "flags": {},
           "_stats": {
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null,
-            "coreVersion": "13.347",
-            "systemId": "daggerheart",
-            "systemVersion": "1.0.0",
-            "lastModifiedBy": null
+            "compendiumSource": null
           },
+          "start": {
+            "time": 0,
+            "combat": null,
+            "combatant": null,
+            "initiative": null,
+            "round": null,
+            "turn": null
+          },
+          "showIcon": 1,
+          "folder": null,
           "_key": "!actors.items.effects!tZwu0fw2WMTLApo7.9gizFt9ovKL05DXu.LmzztuktRkwOCy1a"
         }
       ],
@@ -486,16 +460,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "daggerheart",
-        "systemVersion": "1.0.0",
-        "lastModifiedBy": null
-      },
-      "ownership": {
-        "default": 0
+        "compendiumSource": null
       },
       "_key": "!actors.items!tZwu0fw2WMTLApo7.9gizFt9ovKL05DXu"
     }

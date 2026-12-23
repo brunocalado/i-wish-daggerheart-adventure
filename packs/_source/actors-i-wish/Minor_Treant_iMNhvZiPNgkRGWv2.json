@@ -19,47 +19,18 @@
     },
     "type": "minion",
     "notes": "",
-    "hordeHp": 1,
     "experiences": {},
-    "bonuses": {
-      "roll": {
-        "attack": {
-          "bonus": 0,
-          "dice": []
-        },
-        "action": {
-          "bonus": 0,
-          "dice": []
-        },
-        "reaction": {
-          "bonus": 0,
-          "dice": []
-        }
-      },
-      "damage": {
-        "physical": {
-          "bonus": 0,
-          "dice": []
-        },
-        "magical": {
-          "bonus": 0,
-          "dice": []
-        }
-      }
-    },
     "difficulty": 10,
     "tier": 1,
     "description": "<p>An ambulatory sapling rising up to defend their forest.</p>",
     "resources": {
       "hitPoints": {
-        "max": 1,
         "value": 0,
-        "isReversed": true
+        "max": 1
       },
       "stress": {
-        "max": 1,
         "value": 0,
-        "isReversed": true
+        "max": 1
       }
     },
     "attack": {
@@ -81,45 +52,53 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "value": {
-              "custom": {
-                "enabled": true,
-                "formula": "4"
-              },
-              "multiplier": "flat",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null
+        "main": {
+          "value": {
+            "custom": {
+              "enabled": true,
+              "formula": "4"
             },
-            "applyTo": "hitPoints",
-            "type": [
-              "physical"
-            ],
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+            "multiplier": "flat",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null
+          },
+          "applyTo": "hitPoints",
+          "type": [
+            "physical"
+          ],
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "fullRestore": false,
+          "itemId": null
+        },
+        "resources": {}
       },
-      "_id": "H79XxBxtb8bsQS5b",
-      "systemPath": "actions",
       "type": "attack",
+      "range": "melee",
+      "chatDisplay": false,
+      "_id": "j0GxfRYQvNWTCa4B",
+      "systemPath": "actions",
+      "baseAction": false,
       "description": "",
-      "chatDisplay": true,
+      "originItem": {
+        "type": "itemCollection"
+      },
       "actionType": "action",
+      "triggers": [],
+      "areas": [],
       "cost": [],
       "uses": {
         "value": null,
@@ -136,45 +115,32 @@
         "trait": null,
         "difficulty": null,
         "damageMod": "none"
-      },
-      "range": "",
-      "baseAction": false,
-      "originItem": {
-        "type": "itemCollection"
       }
     },
+    "attribution": {
+      "source": "Daggerheart Core Rulebook",
+      "page": null,
+      "artist": "",
+      "srd": true
+    },
+    "size": "medium",
+    "advantageSources": [],
+    "disadvantageSources": [],
+    "criticalThreshold": 20,
     "damageThresholds": {
       "major": 0,
       "severe": 0
     },
-    "attribution": {},
-    "size": "medium",
-    "criticalThreshold": 20,
-    "rules": {
-      "conditionImmunities": {
-        "hidden": false,
-        "restrained": false,
-        "vulnerable": false
-      },
-      "damageReduction": {
-        "thresholdImmunities": {
-          "minor": false
-        },
-        "reduceSeverity": {
-          "magical": 0,
-          "physical": 0
-        }
-      }
-    }
+    "typeData": null
   },
   "flags": {},
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.4.4",
+    "systemVersion": "2.14.1",
     "createdTime": 1754832535537,
     "modifiedTime": 1767898167816,
     "lastModifiedBy": "YUtlcC1DVzkirPaJ"
@@ -281,29 +247,21 @@
       "_id": "gOgqATDRzPP7Jzbh",
       "img": "icons/magic/symbols/runes-carved-stone-yellow.webp",
       "system": {
-        "description": "<p>The Treant is defeated when they take any damage. For every 5 damage a PC deals to the Treant, defeat an additional Minion within range the attack would succeed against.</p>",
+        "description": "<p>The @Lookup[@name] is defeated when they take any damage. For every 5 damage a PC deals to the @Lookup[@name], defeat an additional Minion within range the attack would succeed against.</p>",
         "resource": null,
         "actions": {},
-        "originItemType": null,
         "attribution": {},
-        "multiclassOrigin": false,
-        "featureForm": "passive"
+        "gmNotes": "",
+        "featureForm": "passive",
+        "granter": null,
+        "actorResources": []
       },
       "effects": [],
       "folder": null,
       "sort": 0,
       "flags": {},
       "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "daggerheart",
-        "systemVersion": "1.0.0",
-        "lastModifiedBy": null
-      },
-      "ownership": {
-        "default": 0
+        "compendiumSource": null
       },
       "_key": "!actors.items!iMNhvZiPNgkRGWv2.gOgqATDRzPP7Jzbh"
     },
@@ -313,24 +271,29 @@
       "_id": "K08WlZwGqzEo4idT",
       "img": "icons/creatures/abilities/tail-strike-bone-orange.webp",
       "system": {
-        "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Minor Treants within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 4 physical damage each. Combine this damage.</p>",
+        "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all @Lookup[@name]s within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal @Lookup[@system.attack.damageFormula] physical damage each. Combine this damage.</p>",
         "resource": null,
         "actions": {
-          "xTMNAHcoErKuR6TZ": {
-            "type": "effect",
-            "_id": "xTMNAHcoErKuR6TZ",
+          "xFlhxnQWmVvDqQ55": {
+            "type": "attack",
+            "_id": "xFlhxnQWmVvDqQ55",
             "systemPath": "actions",
-            "description": "<p><strong>Spend a Fear</strong> to choose a target and spotlight all Minor Treants within Close range of them. Those Minions move into Melee range of the target and make one shared attack roll. On a success, they deal 4 physical damage each. Combine this damage.</p>",
+            "baseAction": false,
+            "description": "",
             "chatDisplay": true,
+            "originItem": {
+              "type": "itemCollection"
+            },
             "actionType": "action",
+            "triggers": [],
             "cost": [
               {
                 "scalable": false,
                 "key": "fear",
                 "value": 1,
+                "itemId": null,
                 "step": null,
-                "consumeOnSuccess": false,
-                "itemId": null
+                "consumeOnSuccess": false
               }
             ],
             "uses": {
@@ -339,40 +302,75 @@
               "recovery": null,
               "consumeOnSuccess": false
             },
-            "effects": [],
+            "damage": {
+              "main": {
+                "applyTo": "hitPoints",
+                "resultBased": false,
+                "value": {
+                  "multiplier": "flat",
+                  "flatMultiplier": 1,
+                  "dice": "d6",
+                  "bonus": null,
+                  "custom": {
+                    "enabled": true,
+                    "formula": "4"
+                  }
+                },
+                "valueAlt": null,
+                "base": false,
+                "type": [
+                  "physical"
+                ],
+                "includeBase": false,
+                "direct": false,
+                "groupAttack": "close",
+                "fullRestore": false,
+                "itemId": null
+              },
+              "resources": {}
+            },
             "target": {
-              "type": "self",
+              "type": "any",
               "amount": null
             },
+            "effects": [],
+            "roll": {
+              "type": "attack",
+              "trait": null,
+              "difficulty": null,
+              "bonus": null,
+              "advState": "neutral",
+              "diceRolling": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "compare": null,
+                "treshold": null
+              },
+              "useDefault": false
+            },
+            "save": {
+              "trait": null,
+              "difficulty": null,
+              "damageMod": "none"
+            },
             "name": "Spend Fear",
-            "img": "icons/creatures/abilities/tail-strike-bone-orange.webp",
             "range": "",
-            "baseAction": false,
-            "originItem": {
-              "type": "itemCollection"
-            }
+            "areas": []
           }
         },
-        "originItemType": null,
         "featureForm": "action",
         "attribution": {},
-        "multiclassOrigin": false
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": []
       },
       "effects": [],
       "folder": null,
       "sort": 0,
       "flags": {},
       "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "daggerheart",
-        "systemVersion": "1.0.0",
-        "lastModifiedBy": null
-      },
-      "ownership": {
-        "default": 0
+        "compendiumSource": null
       },
       "_key": "!actors.items!iMNhvZiPNgkRGWv2.K08WlZwGqzEo4idT"
     }

@@ -12,13 +12,11 @@
     "resources": {
       "hitPoints": {
         "value": 0,
-        "max": 4,
-        "isReversed": true
+        "max": 4
       },
       "stress": {
         "value": 0,
-        "max": 2,
-        "isReversed": true
+        "max": 2
       }
     },
     "motivesAndTactics": "Ambush, hide, overwhelm, protect, trail",
@@ -36,38 +34,11 @@
     },
     "type": "standard",
     "notes": "",
-    "hordeHp": 1,
     "experiences": {
       "3HwCDcCvzVnicJKe": {
         "name": "Tracker",
         "value": 2,
         "description": ""
-      }
-    },
-    "bonuses": {
-      "roll": {
-        "attack": {
-          "bonus": 0,
-          "dice": []
-        },
-        "action": {
-          "bonus": 0,
-          "dice": []
-        },
-        "reaction": {
-          "bonus": 0,
-          "dice": []
-        }
-      },
-      "damage": {
-        "physical": {
-          "bonus": 0,
-          "dice": []
-        },
-        "magical": {
-          "bonus": 0,
-          "dice": []
-        }
       }
     },
     "tier": 1,
@@ -91,45 +62,53 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "value": {
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              },
-              "dice": "d8",
-              "bonus": 1,
-              "multiplier": "flat",
-              "flatMultiplier": 1
+        "main": {
+          "value": {
+            "custom": {
+              "enabled": false,
+              "formula": ""
             },
-            "applyTo": "hitPoints",
-            "type": [
-              "physical"
-            ],
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+            "dice": "d8",
+            "bonus": 1,
+            "multiplier": "flat",
+            "flatMultiplier": 1
+          },
+          "applyTo": "hitPoints",
+          "type": [
+            "physical"
+          ],
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "fullRestore": false,
+          "itemId": null
+        },
+        "resources": {}
       },
-      "_id": "2h3n8m507PoiHPtN",
-      "systemPath": "actions",
       "type": "attack",
+      "range": "melee",
+      "chatDisplay": false,
+      "_id": "hfrhWhfZYFazoJcW",
+      "systemPath": "actions",
+      "baseAction": false,
       "description": "",
-      "chatDisplay": true,
+      "originItem": {
+        "type": "itemCollection"
+      },
       "actionType": "action",
+      "triggers": [],
+      "areas": [],
       "cost": [],
       "uses": {
         "value": null,
@@ -146,41 +125,28 @@
         "trait": null,
         "difficulty": null,
         "damageMod": "none"
-      },
-      "range": "",
-      "baseAction": false,
-      "originItem": {
-        "type": "itemCollection"
       }
     },
-    "attribution": {},
+    "attribution": {
+      "source": "Daggerheart Core Rulebook",
+      "page": null,
+      "artist": "",
+      "srd": true
+    },
     "size": "medium",
+    "advantageSources": [],
+    "disadvantageSources": [],
     "criticalThreshold": 20,
-    "rules": {
-      "conditionImmunities": {
-        "hidden": false,
-        "restrained": false,
-        "vulnerable": false
-      },
-      "damageReduction": {
-        "thresholdImmunities": {
-          "minor": false
-        },
-        "reduceSeverity": {
-          "magical": 0,
-          "physical": 0
-        }
-      }
-    }
+    "typeData": null
   },
   "flags": {},
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.4.4",
+    "systemVersion": "2.14.1",
     "createdTime": 1754832535537,
     "modifiedTime": 1767898167816,
     "lastModifiedBy": "YUtlcC1DVzkirPaJ"
@@ -287,14 +253,14 @@
       "_id": "uo5DbPuQQ018Pyfd",
       "img": "icons/creatures/abilities/wolf-howl-moon-purple.webp",
       "system": {
-        "description": "<p>If the Soldier makes a standard attack and another Sylvan Soldier is within Melee range of the target, deal <strong>1d8+5</strong> physical damage instead of their standard damage.</p>",
+        "description": "<p>If the @Lookup[@name] makes a standard attack and another @Lookup[@name] is within Melee range of the target, deal <strong>1d8+5</strong> physical damage instead of their standard damage.</p>",
         "resource": null,
         "actions": {
           "dmlz83o2JOAoGiuK": {
             "type": "attack",
             "_id": "dmlz83o2JOAoGiuK",
             "systemPath": "actions",
-            "description": "<p>If the Soldier makes a standard attack and another Sylvan Soldier is within Melee range of the target, deal <strong>1d8+5</strong> physical damage instead of their standard damage.</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [],
@@ -305,38 +271,30 @@
               "consumeOnSuccess": false
             },
             "damage": {
-              "parts": [
-                {
-                  "value": {
-                    "custom": {
-                      "enabled": false,
-                      "formula": ""
-                    },
-                    "flatMultiplier": 1,
-                    "dice": "d8",
-                    "bonus": 5,
-                    "multiplier": "flat"
+              "main": {
+                "value": {
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
                   },
-                  "applyTo": "hitPoints",
-                  "type": [
-                    "physical"
-                  ],
-                  "base": false,
-                  "resultBased": false,
-                  "valueAlt": {
-                    "multiplier": "prof",
-                    "flatMultiplier": 1,
-                    "dice": "d6",
-                    "bonus": null,
-                    "custom": {
-                      "enabled": false,
-                      "formula": ""
-                    }
-                  }
-                }
-              ],
-              "includeBase": false,
-              "direct": false
+                  "flatMultiplier": 1,
+                  "dice": "d8",
+                  "bonus": 5,
+                  "multiplier": "flat"
+                },
+                "applyTo": "hitPoints",
+                "type": [
+                  "physical"
+                ],
+                "base": false,
+                "resultBased": false,
+                "valueAlt": null,
+                "includeBase": false,
+                "direct": false,
+                "fullRestore": false,
+                "itemId": null
+              },
+              "resources": {}
             },
             "target": {
               "type": "any",
@@ -369,29 +327,23 @@
             "baseAction": false,
             "originItem": {
               "type": "itemCollection"
-            }
+            },
+            "triggers": [],
+            "areas": []
           }
         },
-        "originItemType": null,
         "attribution": {},
-        "multiclassOrigin": false,
-        "featureForm": "passive"
+        "gmNotes": "",
+        "featureForm": "passive",
+        "granter": null,
+        "actorResources": []
       },
       "effects": [],
       "folder": null,
       "sort": 0,
       "flags": {},
       "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "daggerheart",
-        "systemVersion": "1.0.0",
-        "lastModifiedBy": null
-      },
-      "ownership": {
-        "default": 0
+        "compendiumSource": null
       },
       "_key": "!actors.items!IGbZ4CG2ohJOm7O8.uo5DbPuQQ018Pyfd"
     },
@@ -408,7 +360,7 @@
             "type": "attack",
             "_id": "UyL02IaAO3m8LgWI",
             "systemPath": "actions",
-            "description": "<p><strong>Spend a Fear</strong> to pull down a tree within Close range. A creature hit by the tree must succeed on an Agility Reaction Roll (15) or take <strong>1d10</strong> physical damage.</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [
@@ -417,8 +369,8 @@
                 "key": "fear",
                 "value": 1,
                 "step": null,
-                "consumeOnSuccess": false,
-                "itemId": null
+                "itemId": null,
+                "consumeOnSuccess": false
               }
             ],
             "uses": {
@@ -428,38 +380,30 @@
               "consumeOnSuccess": false
             },
             "damage": {
-              "parts": [
-                {
-                  "value": {
-                    "custom": {
-                      "enabled": false,
-                      "formula": ""
-                    },
-                    "flatMultiplier": 1,
-                    "dice": "d10",
-                    "bonus": null,
-                    "multiplier": "flat"
+              "main": {
+                "value": {
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
                   },
-                  "applyTo": "hitPoints",
-                  "type": [
-                    "physical"
-                  ],
-                  "base": false,
-                  "resultBased": false,
-                  "valueAlt": {
-                    "multiplier": "prof",
-                    "flatMultiplier": 1,
-                    "dice": "d6",
-                    "bonus": null,
-                    "custom": {
-                      "enabled": false,
-                      "formula": ""
-                    }
-                  }
-                }
-              ],
-              "includeBase": false,
-              "direct": false
+                  "flatMultiplier": 1,
+                  "dice": "d10",
+                  "bonus": null,
+                  "multiplier": "flat"
+                },
+                "applyTo": "hitPoints",
+                "type": [
+                  "physical"
+                ],
+                "base": false,
+                "resultBased": false,
+                "valueAlt": null,
+                "includeBase": false,
+                "direct": false,
+                "fullRestore": false,
+                "itemId": null
+              },
+              "resources": {}
             },
             "target": {
               "type": "any",
@@ -492,29 +436,23 @@
             "baseAction": false,
             "originItem": {
               "type": "itemCollection"
-            }
+            },
+            "triggers": [],
+            "areas": []
           }
         },
-        "originItemType": null,
         "featureForm": "action",
         "attribution": {},
-        "multiclassOrigin": false
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": []
       },
       "effects": [],
       "folder": null,
       "sort": 0,
       "flags": {},
       "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "daggerheart",
-        "systemVersion": "1.0.0",
-        "lastModifiedBy": null
-      },
-      "ownership": {
-        "default": 0
+        "compendiumSource": null
       },
       "_key": "!actors.items!IGbZ4CG2ohJOm7O8.phtxvgptyvT3WoeK"
     },
@@ -524,14 +462,14 @@
       "_id": "1dmKoSnV82sLc8xZ",
       "img": "icons/magic/nature/root-vine-leaves-green.webp",
       "system": {
-        "description": "<p>When the Soldier makes a successful attack, you can <strong>mark a Stress</strong> to become Hidden until the Soldier’s next attack or a PC succeeds on an Instinct Roll (14) to fi nd them.</p>",
+        "description": "<p>When the @Lookup[@name] makes a successful attack, you can <strong>mark a Stress</strong> to become Hidden until the @Lookup[@name]'s next attack or a PC succeeds on an Instinct Roll (14) to find them.</p>",
         "resource": null,
         "actions": {
           "l32BjO9J0jFvD0Zy": {
             "type": "effect",
             "_id": "l32BjO9J0jFvD0Zy",
             "systemPath": "actions",
-            "description": "<p>When the Soldier makes a successful attack, you can <strong>mark a Stress</strong> to become Hidden until the Soldier’s next attack or a PC succeeds on an Instinct Roll (14) to fi nd them.</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [
@@ -540,8 +478,8 @@
                 "key": "stress",
                 "value": 1,
                 "step": null,
-                "consumeOnSuccess": false,
-                "itemId": null
+                "itemId": null,
+                "consumeOnSuccess": false
               }
             ],
             "uses": {
@@ -566,42 +504,42 @@
             "baseAction": false,
             "originItem": {
               "type": "itemCollection"
-            }
+            },
+            "triggers": [],
+            "areas": []
           }
         },
-        "originItemType": null,
         "featureForm": "reaction",
         "attribution": {},
-        "multiclassOrigin": false
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": []
       },
       "effects": [
         {
           "name": "Blend In",
           "img": "icons/magic/nature/root-vine-leaves-green.webp",
-          "origin": "Compendium.daggerheart.adversaries.Actor.VtFBt9XBE0WrGGxP.Item.1dmKoSnV82sLc8xZ",
           "transfer": false,
           "_id": "xyXPmPIOtqXYF1TJ",
           "type": "base",
           "system": {
-            "rangeDependence": {
-              "enabled": false,
-              "type": "withinRange",
-              "target": "hostile",
-              "range": "melee"
-            }
+            "changes": [],
+            "duration": {
+              "description": ""
+            },
+            "rangeDependence": null,
+            "stacking": null,
+            "targetDispositions": [],
+            "conditionals": []
           },
-          "changes": [],
           "disabled": false,
           "duration": {
-            "startTime": null,
-            "combat": null,
-            "seconds": null,
-            "rounds": null,
-            "turns": null,
-            "startRound": null,
-            "startTurn": null
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
           },
-          "description": "<p>Become Hidden until the Soldier’s next attack or a PC succeeds on an Instinct Roll (14) to fi nd them.</p>",
+          "description": "<p>Become Hidden until the Soldier's next attack or a PC succeeds on an Instinct Roll (14) to find them.</p>",
           "tint": "#ffffff",
           "statuses": [
             "hidden"
@@ -609,14 +547,11 @@
           "sort": 0,
           "flags": {},
           "_stats": {
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null,
-            "coreVersion": "13.347",
-            "systemId": "daggerheart",
-            "systemVersion": "1.0.0",
-            "lastModifiedBy": null
+            "compendiumSource": null
           },
+          "start": null,
+          "showIcon": 1,
+          "folder": null,
           "_key": "!actors.items.effects!IGbZ4CG2ohJOm7O8.1dmKoSnV82sLc8xZ.xyXPmPIOtqXYF1TJ"
         }
       ],
@@ -624,16 +559,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "daggerheart",
-        "systemVersion": "1.0.0",
-        "lastModifiedBy": null
-      },
-      "ownership": {
-        "default": 0
+        "compendiumSource": null
       },
       "_key": "!actors.items!IGbZ4CG2ohJOm7O8.1dmKoSnV82sLc8xZ"
     }

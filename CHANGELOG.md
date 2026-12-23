@@ -3,6 +3,8 @@
 - [Changed] The module is now installed and updated from GitHub releases.
 - [Fixed] Captain Varek's tokens are linked to his statblock.
 - [Changed] Token images no longer turn when a token moves, so Automatic Token Rotation can stay on.
+- [Fixed] Hordes deal their reduced damage at half HP instead of 0.
+- [Changed] The adversaries taken from the SRD use the Daggerheart 2.14.1 automation: costs on success, summons, countdowns, areas and direct damage.
 
 # 1.0.3
 - Glass Snake is now far more powerful

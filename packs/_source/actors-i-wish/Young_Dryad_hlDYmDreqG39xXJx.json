@@ -12,13 +12,11 @@
     "resources": {
       "hitPoints": {
         "value": 0,
-        "max": 6,
-        "isReversed": true
+        "max": 6
       },
       "stress": {
         "value": 0,
-        "max": 2,
-        "isReversed": true
+        "max": 2
       }
     },
     "resistance": {
@@ -35,7 +33,6 @@
     },
     "type": "leader",
     "notes": "",
-    "hordeHp": 1,
     "experiences": {
       "lSUwWxW8jsQ2xho5": {
         "name": "Leadership",
@@ -43,34 +40,8 @@
         "description": ""
       }
     },
-    "bonuses": {
-      "roll": {
-        "attack": {
-          "bonus": 0,
-          "dice": []
-        },
-        "action": {
-          "bonus": 0,
-          "dice": []
-        },
-        "reaction": {
-          "bonus": 0,
-          "dice": []
-        }
-      },
-      "damage": {
-        "physical": {
-          "bonus": 0,
-          "dice": []
-        },
-        "magical": {
-          "bonus": 0,
-          "dice": []
-        }
-      }
-    },
     "tier": 1,
-    "description": "<p>An imperious tree-person leading their forest’s defenses.</p>",
+    "description": "<p>An imperious tree-person leading their forest's defenses.</p>",
     "motivesAndTactics": "Command, nurture, prune the unwelcome",
     "attack": {
       "name": "Scythe",
@@ -91,45 +62,53 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "value": {
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              },
-              "dice": "d8",
-              "bonus": 5,
-              "multiplier": "flat",
-              "flatMultiplier": 1
+        "main": {
+          "value": {
+            "custom": {
+              "enabled": false,
+              "formula": ""
             },
-            "applyTo": "hitPoints",
-            "type": [
-              "physical"
-            ],
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+            "dice": "d8",
+            "bonus": 5,
+            "multiplier": "flat",
+            "flatMultiplier": 1
+          },
+          "applyTo": "hitPoints",
+          "type": [
+            "physical"
+          ],
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "fullRestore": false,
+          "itemId": null
+        },
+        "resources": {}
       },
-      "_id": "5ykrYaTh3zmejwqz",
-      "systemPath": "actions",
       "type": "attack",
+      "range": "melee",
+      "chatDisplay": false,
+      "_id": "N8oQAHnE34MtwbVA",
+      "systemPath": "actions",
+      "baseAction": false,
       "description": "",
-      "chatDisplay": true,
+      "originItem": {
+        "type": "itemCollection"
+      },
       "actionType": "action",
+      "triggers": [],
+      "areas": [],
       "cost": [],
       "uses": {
         "value": null,
@@ -146,41 +125,28 @@
         "trait": null,
         "difficulty": null,
         "damageMod": "none"
-      },
-      "range": "",
-      "baseAction": false,
-      "originItem": {
-        "type": "itemCollection"
       }
     },
-    "attribution": {},
+    "attribution": {
+      "source": "Daggerheart Core Rulebook",
+      "page": null,
+      "artist": "",
+      "srd": true
+    },
     "size": "medium",
+    "advantageSources": [],
+    "disadvantageSources": [],
     "criticalThreshold": 20,
-    "rules": {
-      "conditionImmunities": {
-        "hidden": false,
-        "restrained": false,
-        "vulnerable": false
-      },
-      "damageReduction": {
-        "thresholdImmunities": {
-          "minor": false
-        },
-        "reduceSeverity": {
-          "magical": 0,
-          "physical": 0
-        }
-      }
-    }
+    "typeData": null
   },
   "flags": {},
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.4.4",
+    "systemVersion": "2.14.1",
     "createdTime": 1754832535537,
     "modifiedTime": 1767898167816,
     "lastModifiedBy": "YUtlcC1DVzkirPaJ"
@@ -294,7 +260,7 @@
             "type": "attack",
             "_id": "0VOUNQKNjwlLhnRW",
             "systemPath": "actions",
-            "description": "<p><strong>Mark a Stress</strong> to spotlight <strong>1d4</strong> allies within range of a target they can attack without moving. On a success, their attacks deal half damage.</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [
@@ -303,8 +269,8 @@
                 "key": "stress",
                 "value": 1,
                 "step": null,
-                "consumeOnSuccess": false,
-                "itemId": null
+                "itemId": null,
+                "consumeOnSuccess": false
               }
             ],
             "uses": {
@@ -314,9 +280,8 @@
               "consumeOnSuccess": false
             },
             "damage": {
-              "parts": [],
-              "includeBase": false,
-              "direct": false
+              "main": null,
+              "resources": {}
             },
             "target": {
               "type": "any",
@@ -349,29 +314,23 @@
             "baseAction": false,
             "originItem": {
               "type": "itemCollection"
-            }
+            },
+            "triggers": [],
+            "areas": []
           }
         },
-        "originItemType": null,
         "featureForm": "action",
         "attribution": {},
-        "multiclassOrigin": false
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": []
       },
       "effects": [],
       "folder": null,
       "sort": 0,
       "flags": {},
       "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "daggerheart",
-        "systemVersion": "1.0.0",
-        "lastModifiedBy": null
-      },
-      "ownership": {
-        "default": 0
+        "compendiumSource": null
       },
       "_key": "!actors.items!hlDYmDreqG39xXJx.lXhVuh31S2N4NVPG"
     },
@@ -381,14 +340,14 @@
       "_id": "i8NoUGUTNY2C5NhC",
       "img": "icons/magic/nature/root-vine-barrier-wall-brown.webp",
       "system": {
-        "description": "<p><strong>Spend a Fear</strong> to form a cage around a target within Very Close range and Restrain them until they’re freed with a successful Strength Roll. When a creature makes an action roll against the cage, they must mark a Stress. </p>",
+        "description": "<p><strong>Spend a Fear</strong> to form a cage around a target within Very Close range and Restrain them until they're freed with a successful Strength Roll. When a creature makes an action roll against the cage, they must mark a Stress.</p>",
         "resource": null,
         "actions": {
           "cXOjhfMgKh2yD1mc": {
             "type": "effect",
             "_id": "cXOjhfMgKh2yD1mc",
             "systemPath": "actions",
-            "description": "<p><strong>Spend a Fear</strong> to form a cage around a target within Very Close range and Restrain them until they’re freed with a successful Strength Roll. When a creature makes an action roll against the cage, they must mark a Stress.</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [
@@ -397,8 +356,8 @@
                 "key": "fear",
                 "value": 1,
                 "step": null,
-                "consumeOnSuccess": false,
-                "itemId": null
+                "itemId": null,
+                "consumeOnSuccess": false
               }
             ],
             "uses": {
@@ -423,57 +382,62 @@
             "baseAction": false,
             "originItem": {
               "type": "itemCollection"
-            }
+            },
+            "triggers": [],
+            "areas": []
           }
         },
-        "originItemType": null,
         "featureForm": "action",
         "attribution": {},
-        "multiclassOrigin": false
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": []
       },
       "effects": [
         {
           "name": "Thorny Cage",
           "img": "icons/magic/nature/root-vine-barrier-wall-brown.webp",
-          "origin": "Compendium.daggerheart.adversaries.Actor.8yUj2Mzvnifhxegm.Item.i8NoUGUTNY2C5NhC",
           "transfer": false,
           "_id": "k8LzBWRZo6VPqvpH",
           "type": "base",
           "system": {
-            "rangeDependence": {
-              "enabled": false,
-              "type": "withinRange",
-              "target": "hostile",
-              "range": "melee"
-            }
+            "changes": [],
+            "duration": {
+              "type": "temporary",
+              "description": "<p>Until they're freed with a successful Strength Roll.</p>"
+            },
+            "rangeDependence": null,
+            "stacking": null,
+            "targetDispositions": [],
+            "conditionals": []
           },
-          "changes": [],
           "disabled": false,
           "duration": {
-            "startTime": null,
-            "combat": null,
-            "seconds": null,
-            "rounds": null,
-            "turns": null,
-            "startRound": null,
-            "startTurn": null
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
           },
-          "description": "<p>You are <em>Restrained</em> until you're freed with a successful Strength Roll. When a creature makes an action roll against the cage, they must mark a Stress. </p>",
+          "description": "<p>You are <em>Restrained</em> until you're freed with a successful Strength Roll. When a creature makes an action roll against the cage, they must mark a Stress.</p>",
           "tint": "#ffffff",
           "statuses": [
-            "restrain"
+            "restrained"
           ],
           "sort": 0,
           "flags": {},
           "_stats": {
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null,
-            "coreVersion": "13.347",
-            "systemId": "daggerheart",
-            "systemVersion": "1.0.0",
-            "lastModifiedBy": null
+            "compendiumSource": null
           },
+          "start": {
+            "time": 0,
+            "combat": null,
+            "combatant": null,
+            "initiative": null,
+            "round": null,
+            "turn": null
+          },
+          "showIcon": 1,
+          "folder": null,
           "_key": "!actors.items.effects!hlDYmDreqG39xXJx.i8NoUGUTNY2C5NhC.k8LzBWRZo6VPqvpH"
         }
       ],
@@ -481,16 +445,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "daggerheart",
-        "systemVersion": "1.0.0",
-        "lastModifiedBy": null
-      },
-      "ownership": {
-        "default": 0
+        "compendiumSource": null
       },
       "_key": "!actors.items!hlDYmDreqG39xXJx.i8NoUGUTNY2C5NhC"
     },
@@ -500,29 +455,89 @@
       "_id": "4f79icB7Dd1xLEZQ",
       "img": "icons/skills/melee/strike-weapons-orange.webp",
       "system": {
-        "description": "<p>When the Dryad makes a successful attack against a PC, you gain a Fear.</p>",
+        "description": "<p>When the @Lookup[@name] makes a successful attack against a PC, you gain a Fear.</p>",
         "resource": null,
-        "actions": {},
-        "originItemType": null,
+        "actions": {
+          "9MGyAjWtLbDz8Znu": {
+            "type": "healing",
+            "_id": "9MGyAjWtLbDz8Znu",
+            "systemPath": "actions",
+            "description": "",
+            "chatDisplay": true,
+            "actionType": "reaction",
+            "cost": [],
+            "uses": {
+              "value": null,
+              "max": "",
+              "recovery": null,
+              "consumeOnSuccess": false
+            },
+            "damage": {
+              "main": null,
+              "resources": {
+                "fear": {
+                  "value": {
+                    "custom": {
+                      "enabled": true,
+                      "formula": "1"
+                    },
+                    "multiplier": "flat",
+                    "flatMultiplier": 1,
+                    "dice": "d6",
+                    "bonus": null
+                  },
+                  "applyTo": "fear",
+                  "base": false,
+                  "resultBased": false,
+                  "valueAlt": null,
+                  "fullRestore": false,
+                  "itemId": null
+                }
+              }
+            },
+            "target": {
+              "type": "any",
+              "amount": null
+            },
+            "effects": [],
+            "roll": {
+              "type": null,
+              "trait": null,
+              "difficulty": null,
+              "bonus": null,
+              "advState": "neutral",
+              "diceRolling": {
+                "multiplier": "prof",
+                "flatMultiplier": 1,
+                "dice": "d6",
+                "compare": null,
+                "treshold": null
+              },
+              "useDefault": false
+            },
+            "name": "Gain Fear",
+            "img": "icons/skills/melee/strike-weapons-orange.webp",
+            "range": "",
+            "baseAction": false,
+            "originItem": {
+              "type": "itemCollection"
+            },
+            "triggers": [],
+            "areas": []
+          }
+        },
         "featureForm": "reaction",
         "attribution": {},
-        "multiclassOrigin": false
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": []
       },
       "effects": [],
       "folder": null,
       "sort": 0,
       "flags": {},
       "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "daggerheart",
-        "systemVersion": "1.0.0",
-        "lastModifiedBy": null
-      },
-      "ownership": {
-        "default": 0
+        "compendiumSource": null
       },
       "_key": "!actors.items!hlDYmDreqG39xXJx.4f79icB7Dd1xLEZQ"
     }

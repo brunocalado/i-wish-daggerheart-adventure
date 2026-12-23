@@ -12,13 +12,11 @@
     "resources": {
       "hitPoints": {
         "value": 0,
-        "max": 5,
-        "isReversed": true
+        "max": 5
       },
       "stress": {
         "value": 0,
-        "max": 3,
-        "isReversed": true
+        "max": 3
       }
     },
     "resistance": {
@@ -35,7 +33,6 @@
     },
     "type": "horde",
     "notes": "",
-    "hordeHp": 1,
     "experiences": {
       "hJHaPH3178AFdAgT": {
         "name": "Scent Tracking",
@@ -43,69 +40,44 @@
         "value": 3
       }
     },
-    "bonuses": {
-      "roll": {
-        "attack": {
-          "bonus": 0,
-          "dice": []
-        },
-        "action": {
-          "bonus": 0,
-          "dice": []
-        },
-        "reaction": {
-          "bonus": 0,
-          "dice": []
-        }
-      },
-      "damage": {
-        "physical": {
-          "bonus": 0,
-          "dice": []
-        },
-        "magical": {
-          "bonus": 0,
-          "dice": []
-        }
-      }
-    },
     "tier": 1,
     "description": "<p>Unnatural hounds lit from within by hellfire.</p>",
     "motivesAndTactics": "Cause fear, consume flesh, please masters",
     "attack": {
       "damage": {
-        "parts": [
-          {
-            "value": {
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              },
-              "flatMultiplier": 1,
-              "dice": "d8",
-              "bonus": 2,
-              "multiplier": "flat"
+        "main": {
+          "value": {
+            "custom": {
+              "enabled": false,
+              "formula": ""
             },
-            "applyTo": "hitPoints",
-            "type": [
-              "physical"
-            ],
-            "valueAlt": {
-              "multiplier": "flat",
-              "flatMultiplier": 1,
-              "dice": "d4",
-              "bonus": 1,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "resultBased": false,
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+            "flatMultiplier": 1,
+            "dice": "d8",
+            "bonus": 2,
+            "multiplier": "flat"
+          },
+          "applyTo": "hitPoints",
+          "type": [
+            "physical"
+          ],
+          "valueAlt": {
+            "multiplier": "flat",
+            "flatMultiplier": 2,
+            "dice": "d4",
+            "bonus": 1,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "resultBased": false,
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "fullRestore": false,
+          "itemId": null
+        },
+        "resources": {}
       },
       "name": "Claws and Fangs",
       "img": "icons/creatures/abilities/mouth-teeth-rows-red.webp",
@@ -124,13 +96,19 @@
         },
         "useDefault": false
       },
-      "range": "",
-      "_id": "RLsmCyC1UbSHe3Jk",
-      "systemPath": "actions",
+      "range": "melee",
       "type": "attack",
+      "chatDisplay": false,
+      "_id": "9dXtuRFooaa5710y",
+      "systemPath": "actions",
+      "baseAction": false,
       "description": "",
-      "chatDisplay": true,
+      "originItem": {
+        "type": "itemCollection"
+      },
       "actionType": "action",
+      "triggers": [],
+      "areas": [],
       "cost": [],
       "uses": {
         "value": null,
@@ -147,30 +125,22 @@
         "trait": null,
         "difficulty": null,
         "damageMod": "none"
-      },
-      "baseAction": false,
-      "originItem": {
-        "type": "itemCollection"
       }
     },
-    "attribution": {},
+    "attribution": {
+      "source": "Daggerheart Core Rulebook",
+      "page": null,
+      "artist": "",
+      "srd": true
+    },
     "size": "large",
+    "advantageSources": [],
+    "disadvantageSources": [],
     "criticalThreshold": 20,
-    "rules": {
-      "conditionImmunities": {
-        "hidden": false,
-        "restrained": false,
-        "vulnerable": false
-      },
-      "damageReduction": {
-        "thresholdImmunities": {
-          "minor": false
-        },
-        "reduceSeverity": {
-          "magical": 0,
-          "physical": 0
-        }
-      }
+    "typeData": {
+      "type": "horde",
+      "hordeHP": 1,
+      "hordeDamage": "1d4+1"
     }
   },
   "flags": {},
@@ -178,9 +148,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.4.4",
+    "systemVersion": "2.14.1",
     "createdTime": 1754832535537,
     "modifiedTime": 1767898167816,
     "lastModifiedBy": "YUtlcC1DVzkirPaJ"
@@ -282,49 +252,17 @@
   },
   "items": [
     {
-      "name": "Horde (2d4+1)",
-      "type": "feature",
-      "system": {
-        "description": "<p>When the Pack has marked half or more of their HP, their standard attack deals <strong>1d4+1</strong> physical damage instead.</p>",
-        "resource": null,
-        "actions": {},
-        "originItemType": null,
-        "attribution": {},
-        "multiclassOrigin": false,
-        "featureForm": "passive"
-      },
-      "_id": "NXzJLDoJBJqCXlOm",
-      "img": "icons/creatures/magical/humanoid-silhouette-aliens-green.webp",
-      "effects": [],
-      "folder": null,
-      "sort": 0,
-      "flags": {},
-      "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "daggerheart",
-        "systemVersion": "1.0.0",
-        "lastModifiedBy": null
-      },
-      "ownership": {
-        "default": 0
-      },
-      "_key": "!actors.items!iQyN9GND4a2YYTix.NXzJLDoJBJqCXlOm"
-    },
-    {
       "name": "Dreadhowl",
       "type": "feature",
       "system": {
-        "description": "<p><strong>Mark a Stress</strong> to make all targets within Very Close range lose a Hope. If a target is not able to lose a Hope, they must instead mark 2 Stress.</p><p>@Template[type:emanation|range:vc]</p>",
+        "description": "<p><strong>Mark a Stress</strong> to make all targets within Very Close range lose a Hope. If a target is not able to lose a Hope, they must instead mark 2 Stress.</p>",
         "resource": null,
         "actions": {
           "XyLlX9RWSxciZ7oV": {
             "type": "damage",
             "_id": "XyLlX9RWSxciZ7oV",
             "systemPath": "actions",
-            "description": "<p><strong>Mark a Stress</strong> to make all targets within Very Close range lose a Hope. If a target is not able to lose a Hope, they must instead mark 2 Stress.</p><p>@Template[type:emanation|range:vc]</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [],
@@ -335,8 +273,9 @@
               "consumeOnSuccess": false
             },
             "damage": {
-              "parts": [
-                {
+              "main": null,
+              "resources": {
+                "hope": {
                   "value": {
                     "custom": {
                       "enabled": true,
@@ -350,21 +289,11 @@
                   "applyTo": "hope",
                   "base": false,
                   "resultBased": false,
-                  "valueAlt": {
-                    "multiplier": "prof",
-                    "flatMultiplier": 1,
-                    "dice": "d6",
-                    "bonus": null,
-                    "custom": {
-                      "enabled": false,
-                      "formula": ""
-                    }
-                  },
-                  "type": []
+                  "valueAlt": null,
+                  "fullRestore": false,
+                  "itemId": null
                 }
-              ],
-              "includeBase": false,
-              "direct": false
+              }
             },
             "target": {
               "type": "any",
@@ -374,16 +303,28 @@
             "name": "Lose Hope",
             "img": "icons/creatures/unholy/demons-horned-glowing-pink.webp",
             "range": "veryClose",
+            "areas": [
+              {
+                "name": "Dreadhowl",
+                "type": "placed",
+                "shape": "emanation",
+                "size": "veryClose",
+                "effects": [],
+                "hasHole": false
+              }
+            ],
             "baseAction": false,
             "originItem": {
               "type": "itemCollection"
-            }
+            },
+            "triggers": []
           }
         },
-        "originItemType": null,
         "featureForm": "action",
         "attribution": {},
-        "multiclassOrigin": false
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": []
       },
       "_id": "WEbHwamS5ZBphiKq",
       "img": "icons/creatures/unholy/demons-horned-glowing-pink.webp",
@@ -392,16 +333,7 @@
       "sort": 0,
       "flags": {},
       "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "daggerheart",
-        "systemVersion": "1.0.0",
-        "lastModifiedBy": null
-      },
-      "ownership": {
-        "default": 0
+        "compendiumSource": null
       },
       "_key": "!actors.items!iQyN9GND4a2YYTix.WEbHwamS5ZBphiKq"
     },
@@ -427,8 +359,9 @@
               "consumeOnSuccess": false
             },
             "damage": {
-              "parts": [
-                {
+              "main": null,
+              "resources": {
+                "fear": {
                   "value": {
                     "custom": {
                       "enabled": true,
@@ -442,21 +375,11 @@
                   "applyTo": "fear",
                   "base": false,
                   "resultBased": false,
-                  "valueAlt": {
-                    "multiplier": "prof",
-                    "flatMultiplier": 1,
-                    "dice": "d6",
-                    "bonus": null,
-                    "custom": {
-                      "enabled": false,
-                      "formula": ""
-                    }
-                  },
-                  "type": []
+                  "valueAlt": null,
+                  "fullRestore": false,
+                  "itemId": null
                 }
-              ],
-              "includeBase": false,
-              "direct": false
+              }
             },
             "target": {
               "type": "any",
@@ -484,74 +407,116 @@
             "baseAction": false,
             "originItem": {
               "type": "itemCollection"
-            }
+            },
+            "triggers": [],
+            "areas": []
           }
         },
-        "originItemType": null,
         "featureForm": "reaction",
         "attribution": {},
-        "multiclassOrigin": false
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": []
       },
-      "_id": "Nix4YWJ8bkK2a3eJ",
+      "_id": "3mOBJE5c3cP2cGP1",
       "img": "icons/skills/melee/strike-weapons-orange.webp",
       "effects": [],
       "folder": null,
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "13.351",
-        "systemId": "daggerheart",
-        "systemVersion": "1.4.4",
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
+        "compendiumSource": null
       },
-      "ownership": {
-        "default": 0
-      },
-      "_key": "!actors.items!iQyN9GND4a2YYTix.Nix4YWJ8bkK2a3eJ"
-    }
-  ],
-  "effects": [
+      "_key": "!actors.items!iQyN9GND4a2YYTix.3mOBJE5c3cP2cGP1"
+    },
     {
-      "type": "horde",
+      "type": "feature",
       "name": "Horde",
-      "img": "icons/magic/movement/chevrons-down-yellow.webp",
-      "disabled": true,
-      "_id": "dPZ7PwvTERjtG92P",
+      "img": "icons/creatures/magical/humanoid-silhouette-aliens-green.webp",
       "system": {
-        "rangeDependence": {
-          "enabled": false,
-          "type": "withinRange",
-          "target": "hostile",
-          "range": "melee"
+        "description": "When the @Lookup[@name] have marked half or more of their HP, their standard attack deals @Lookup[@system.typeData.hordeDamage] @Lookup[@system.attackDamageType] damage instead.",
+        "attribution": {},
+        "gmNotes": "",
+        "resource": null,
+        "actions": {},
+        "granter": null,
+        "featureForm": "passive",
+        "actorResources": []
+      },
+      "flags": {
+        "daggerheart": {
+          "hordeFeature": true
         }
       },
-      "changes": [],
-      "duration": {
-        "startTime": 0,
-        "combat": null
-      },
-      "description": "",
-      "origin": null,
-      "tint": "#ffffff",
-      "transfer": false,
-      "statuses": [],
+      "effects": [
+        {
+          "name": "Horde",
+          "img": "icons/magic/movement/chevrons-down-yellow.webp",
+          "system": {
+            "conditionals": [
+              {
+                "type": "dataCompare",
+                "key": "system.resources.hitPoints.value",
+                "comparator": "greaterEquals",
+                "value": "@system.resources.hitPoints.max / 2"
+              }
+            ],
+            "changes": [
+              {
+                "type": "standardAttack",
+                "value": {
+                  "name": "",
+                  "damageTypes": [],
+                  "attackRange": null,
+                  "trait": null,
+                  "damageFormula": "@system.typeData.hordeDamage",
+                  "img": null
+                },
+                "priority": 0,
+                "phase": "initial"
+              }
+            ],
+            "duration": {
+              "description": ""
+            },
+            "rangeDependence": null,
+            "stacking": null,
+            "targetDispositions": []
+          },
+          "_id": "H3GhjuvEU8rIfwAk",
+          "type": "base",
+          "disabled": false,
+          "start": null,
+          "duration": {
+            "value": null,
+            "units": "seconds",
+            "expiry": null,
+            "expired": false
+          },
+          "description": "",
+          "tint": "#ffffff",
+          "transfer": true,
+          "statuses": [],
+          "showIcon": 2,
+          "folder": null,
+          "sort": 0,
+          "flags": {},
+          "_stats": {
+            "compendiumSource": null
+          },
+          "_key": "!actors.items.effects!iQyN9GND4a2YYTix.hpM5SpIOzehpszhJ.H3GhjuvEU8rIfwAk"
+        }
+      ],
+      "_id": "hpM5SpIOzehpszhJ",
+      "folder": null,
       "sort": 0,
-      "flags": {},
       "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "daggerheart",
-        "systemVersion": "1.0.0",
-        "lastModifiedBy": null
+        "compendiumSource": null
       },
-      "_key": "!actors.effects!iQyN9GND4a2YYTix.dPZ7PwvTERjtG92P"
+      "_key": "!actors.items!iQyN9GND4a2YYTix.hpM5SpIOzehpszhJ"
     }
   ],
+  "effects": [],
   "sort": 0,
   "ownership": {
     "default": 0
