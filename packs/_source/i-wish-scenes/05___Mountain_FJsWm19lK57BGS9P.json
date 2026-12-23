@@ -41314,7 +41314,13 @@
   "journal": null,
   "journalEntryPage": null,
   "weather": "",
-  "flags": {},
+  "flags": {
+    "daggerheart": {
+      "sceneEnvironments": [
+        "Actor.dMt5Hs8nYc3LxB6q"
+      ]
+    }
+  },
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,

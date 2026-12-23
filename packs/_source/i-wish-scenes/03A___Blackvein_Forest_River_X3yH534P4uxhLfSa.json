@@ -76,7 +76,14 @@
   "journal": null,
   "journalEntryPage": null,
   "weather": "",
-  "flags": {},
+  "flags": {
+    "daggerheart": {
+      "sceneEnvironments": [
+        "Actor.bVf7Kq2mXs9TzR4w",
+        "Actor.nOwgTG5ZYgzAbVXB"
+      ]
+    }
+  },
   "_stats": {
     "compendiumSource": "Compendium.i-wish-daggerheart-adventure.i-wish-scenes.Scene.X3yH534P4uxhLfSa",
     "duplicateSource": null,

@@ -9,6 +9,7 @@
 - [Fixed] The Elite Glass Snake deals direct damage, as its Bone Breaker feature says.
 - [Fixed] Text errors in the statblocks.
 - [Added] Roll buttons and loot table links in the journal.
+- [Added] Environments with countdowns for the forest and the mountain, attached to their scenes.
 
 # 1.0.3
 - Glass Snake is now far more powerful
