@@ -1,4 +1,4 @@
-# Unreleased
+# 1.1.0
 - [Breaking][Changed] Requires Foundry VTT 14 and Daggerheart 2.14.1. Actors and scenes already in a world are not changed; import them again to get the fixes below.
 - [Changed] The module is now installed and updated from GitHub releases.
 - [Fixed] Captain Varek's tokens are linked to his statblock.
