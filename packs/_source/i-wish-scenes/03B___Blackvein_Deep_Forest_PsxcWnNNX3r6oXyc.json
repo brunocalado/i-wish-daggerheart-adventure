@@ -3,21 +3,6 @@
   "name": "03B - Blackvein Deep Forest",
   "_id": "PsxcWnNNX3r6oXyc",
   "navigation": false,
-  "background": {
-    "src": "modules/i-wish-daggerheart-adventure/maps/Blackvein-Ridge-Forest.jpg",
-    "anchorX": 0,
-    "anchorY": 0,
-    "offsetX": 0,
-    "offsetY": 0,
-    "fit": "fill",
-    "scaleX": 1,
-    "scaleY": 1,
-    "rotation": 0,
-    "tint": "#ffffff",
-    "alphaThreshold": 0
-  },
-  "foreground": null,
-  "foregroundElevation": null,
   "thumb": "modules/i-wish-daggerheart-adventure/assets/scenes/PsxcWnNNX3r6oXyc-thumb.webp",
   "width": 9000,
   "height": 9000,
@@ -27,7 +12,6 @@
     "y": null,
     "scale": null
   },
-  "backgroundColor": "#000000",
   "grid": {
     "type": 1,
     "size": 150,
@@ -40,12 +24,11 @@
   },
   "tokenVision": true,
   "fog": {
-    "exploration": false,
-    "overlay": null,
     "colors": {
       "explored": null,
       "unexplored": null
-    }
+    },
+    "mode": 0
   },
   "environment": {
     "darknessLevel": 0,
@@ -87,7 +70,6 @@
   "notes": [],
   "sounds": [],
   "regions": [],
-  "templates": [],
   "tiles": [],
   "walls": [],
   "playlist": null,
@@ -100,7 +82,7 @@
     "compendiumSource": "Compendium.i-wish-daggerheart-adventure.i-wish-scenes.Scene.PsxcWnNNX3r6oXyc",
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
     "systemVersion": "1.0.0",
     "createdTime": 1754831872411,
@@ -114,6 +96,65 @@
   "active": false,
   "navOrder": 0,
   "sort": 0,
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "03B - Blackvein Deep Forest",
+      "background": {
+        "color": "#000000",
+        "src": "modules/i-wish-daggerheart-adventure/maps/Blackvein-Ridge-Forest.jpg",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "daggerheart",
+        "systemVersion": "1.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "elevation": {
+        "bottom": 0,
+        "top": null
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!PsxcWnNNX3r6oXyc.defaultLevel0000"
+    }
+  ],
+  "shiftX": 0,
+  "shiftY": 0,
+  "initialLevel": "defaultLevel0000",
+  "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+  },
   "_key": "!scenes!PsxcWnNNX3r6oXyc",
-  "levels": []
+  "templates": []
 }

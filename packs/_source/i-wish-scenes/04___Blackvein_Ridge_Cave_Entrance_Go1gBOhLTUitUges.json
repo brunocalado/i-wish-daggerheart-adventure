@@ -3,21 +3,6 @@
   "name": "04 - Blackvein Ridge Cave Entrance",
   "_id": "Go1gBOhLTUitUges",
   "navigation": false,
-  "background": {
-    "src": "modules/i-wish-daggerheart-adventure/maps/Blackvein-Ridge-Cave-Entrance.jpg",
-    "anchorX": 0,
-    "anchorY": 0,
-    "offsetX": 0,
-    "offsetY": 0,
-    "fit": "fill",
-    "scaleX": 1,
-    "scaleY": 1,
-    "rotation": 0,
-    "tint": "#ffffff",
-    "alphaThreshold": 0
-  },
-  "foreground": null,
-  "foregroundElevation": null,
   "thumb": "modules/i-wish-daggerheart-adventure/assets/scenes/Go1gBOhLTUitUges-thumb.webp",
   "width": 3000,
   "height": 3000,
@@ -25,9 +10,8 @@
   "initial": {
     "x": 1777,
     "y": 987,
-    "scale": 0.6517686303978568
+    "scale": 0.652
   },
-  "backgroundColor": "#000000",
   "grid": {
     "type": 1,
     "size": 150,
@@ -40,12 +24,11 @@
   },
   "tokenVision": true,
   "fog": {
-    "exploration": false,
-    "overlay": null,
     "colors": {
       "explored": null,
       "unexplored": null
-    }
+    },
+    "mode": 0
   },
   "environment": {
     "darknessLevel": 0,
@@ -93,16 +76,13 @@
         "src": "modules/i-wish-daggerheart-adventure/imgs/Glass-Snake-Token.webp",
         "anchorX": 0.5,
         "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
         "fit": "contain",
         "scaleX": 1,
         "scaleY": 1,
-        "rotation": 0,
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
-      "lockRotation": false,
+      "lockRotation": true,
       "rotation": 0,
       "alpha": 1,
       "disposition": -1,
@@ -149,7 +129,7 @@
         "saturation": 0,
         "contrast": 0
       },
-      "detectionModes": [],
+      "detectionModes": {},
       "occludable": {
         "radius": 0
       },
@@ -196,6 +176,8 @@
       "locked": false,
       "_movementHistory": [],
       "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
       "_key": "!scenes.tokens!Go1gBOhLTUitUges.1HWKMhl2npozCism"
     }
   ],
@@ -203,7 +185,6 @@
   "notes": [],
   "sounds": [],
   "regions": [],
-  "templates": [],
   "tiles": [],
   "walls": [],
   "playlist": null,
@@ -216,7 +197,7 @@
     "compendiumSource": "Compendium.i-wish-daggerheart-adventure.i-wish-scenes.Scene.Go1gBOhLTUitUges",
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
     "systemVersion": "1.0.0",
     "createdTime": 1754831872411,
@@ -230,6 +211,65 @@
   "active": false,
   "navOrder": 0,
   "sort": 0,
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "04 - Blackvein Ridge Cave Entrance",
+      "background": {
+        "color": "#000000",
+        "src": "modules/i-wish-daggerheart-adventure/maps/Blackvein-Ridge-Cave-Entrance.jpg",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "daggerheart",
+        "systemVersion": "1.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "elevation": {
+        "bottom": 0,
+        "top": null
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!Go1gBOhLTUitUges.defaultLevel0000"
+    }
+  ],
+  "shiftX": 0,
+  "shiftY": 0,
+  "initialLevel": "defaultLevel0000",
+  "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+  },
   "_key": "!scenes!Go1gBOhLTUitUges",
-  "levels": []
+  "templates": []
 }

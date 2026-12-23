@@ -1,5 +1,8 @@
 # Unreleased
+- [Breaking][Changed] Requires Foundry VTT 14 and Daggerheart 2.14.1. Actors and scenes already in a world are not changed; import them again to get the fixes below.
 - [Changed] The module is now installed and updated from GitHub releases.
+- [Fixed] Captain Varek's tokens are linked to his statblock.
+- [Changed] Token images no longer turn when a token moves, so Automatic Token Rotation can stay on.
 
 # 1.0.3
 - Glass Snake is now far more powerful

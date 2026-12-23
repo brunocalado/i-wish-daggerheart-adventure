@@ -2,21 +2,6 @@
   "folder": null,
   "name": "06 - Mountain Chamber",
   "navigation": false,
-  "background": {
-    "src": "modules/i-wish-daggerheart-adventure/maps/Mountain-Chamber.jpg",
-    "anchorX": 0,
-    "anchorY": 0,
-    "offsetX": 0,
-    "offsetY": 0,
-    "fit": "fill",
-    "scaleX": 1,
-    "scaleY": 1,
-    "rotation": 0,
-    "tint": "#ffffff",
-    "alphaThreshold": 0
-  },
-  "foreground": null,
-  "foregroundElevation": null,
   "thumb": "modules/i-wish-daggerheart-adventure/assets/scenes/Lm3G6VuaYwxlTUCF-thumb.webp",
   "width": 4500,
   "height": 4500,
@@ -26,7 +11,6 @@
     "y": 1420,
     "scale": 0.35
   },
-  "backgroundColor": "#000000",
   "grid": {
     "type": 1,
     "size": 150,
@@ -39,12 +23,11 @@
   },
   "tokenVision": true,
   "fog": {
-    "exploration": false,
-    "overlay": null,
     "colors": {
       "explored": null,
       "unexplored": null
-    }
+    },
+    "mode": 0
   },
   "environment": {
     "darknessLevel": 0,
@@ -113,6 +96,7 @@
       "interface": false,
       "flags": {},
       "text": "group start here",
+      "levels": [],
       "_key": "!scenes.drawings!Lm3G6VuaYwxlTUCF.R76vxH4RwfnGmdCH"
     }
   ],
@@ -127,16 +111,13 @@
         "src": "modules/i-wish-daggerheart-adventure/imgs/Keeper-of-Secrets-Token.webp",
         "anchorX": 0.5,
         "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
         "fit": "contain",
         "scaleX": 1,
         "scaleY": 1,
-        "rotation": 0,
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
-      "lockRotation": false,
+      "lockRotation": true,
       "rotation": 0,
       "alpha": 1,
       "disposition": -1,
@@ -183,7 +164,7 @@
         "saturation": 0,
         "contrast": 0
       },
-      "detectionModes": [],
+      "detectionModes": {},
       "occludable": {
         "radius": 0
       },
@@ -230,6 +211,8 @@
       "locked": false,
       "_movementHistory": [],
       "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
       "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.4jKCTV2j8SWtkVLK"
     },
     {
@@ -242,16 +225,13 @@
         "src": "modules/i-wish-daggerheart-adventure/imgs/Demonic-Hound-Token.webp",
         "anchorX": 0.5,
         "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
         "fit": "contain",
         "scaleX": 1,
         "scaleY": 1,
-        "rotation": 0,
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
-      "lockRotation": false,
+      "lockRotation": true,
       "rotation": 0,
       "alpha": 1,
       "disposition": -1,
@@ -298,7 +278,7 @@
         "saturation": 0,
         "contrast": 0
       },
-      "detectionModes": [],
+      "detectionModes": {},
       "occludable": {
         "radius": 0
       },
@@ -345,6 +325,8 @@
       "locked": false,
       "_movementHistory": [],
       "_regions": [],
+      "depth": 2,
+      "level": "defaultLevel0000",
       "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.27pyJwgQ7FWyaGHn"
     },
     {
@@ -357,16 +339,13 @@
         "src": "modules/i-wish-daggerheart-adventure/imgs/Demonic-Hound-Token.webp",
         "anchorX": 0.5,
         "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
         "fit": "contain",
         "scaleX": 1,
         "scaleY": 1,
-        "rotation": 0,
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
-      "lockRotation": false,
+      "lockRotation": true,
       "rotation": 0,
       "alpha": 1,
       "disposition": -1,
@@ -413,7 +392,7 @@
         "saturation": 0,
         "contrast": 0
       },
-      "detectionModes": [],
+      "detectionModes": {},
       "occludable": {
         "radius": 0
       },
@@ -460,6 +439,8 @@
       "locked": false,
       "_movementHistory": [],
       "_regions": [],
+      "depth": 2,
+      "level": "defaultLevel0000",
       "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.rEhgzsh9PsJRsD2Z"
     },
     {
@@ -472,16 +453,13 @@
         "src": "modules/i-wish-daggerheart-adventure/imgs/Demonic-Hound-Token.webp",
         "anchorX": 0.5,
         "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
         "fit": "contain",
         "scaleX": 1,
         "scaleY": 1,
-        "rotation": 0,
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
-      "lockRotation": false,
+      "lockRotation": true,
       "rotation": 0,
       "alpha": 1,
       "disposition": -1,
@@ -528,7 +506,7 @@
         "saturation": 0,
         "contrast": 0
       },
-      "detectionModes": [],
+      "detectionModes": {},
       "occludable": {
         "radius": 0
       },
@@ -575,6 +553,8 @@
       "locked": false,
       "_movementHistory": [],
       "_regions": [],
+      "depth": 2,
+      "level": "defaultLevel0000",
       "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.Ab27Xl7KHCKtLdVH"
     },
     {
@@ -587,16 +567,13 @@
         "src": "modules/i-wish-daggerheart-adventure/imgs/Captain-Varek-Thorne-Token.webp",
         "anchorX": 0.5,
         "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
         "fit": "contain",
         "scaleX": 1,
         "scaleY": 1,
-        "rotation": 0,
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
-      "lockRotation": false,
+      "lockRotation": true,
       "rotation": 0,
       "alpha": 1,
       "disposition": -1,
@@ -643,7 +620,7 @@
         "saturation": 0,
         "contrast": 0
       },
-      "detectionModes": [],
+      "detectionModes": {},
       "occludable": {
         "radius": 0
       },
@@ -667,7 +644,7 @@
       },
       "movementAction": null,
       "flags": {},
-      "actorId": "GT77tUYThZVv9ZKH",
+      "actorId": "9asyHV8Upl2xLjSa",
       "hidden": false,
       "sort": 5,
       "shape": 4,
@@ -690,6 +667,8 @@
       "locked": false,
       "_movementHistory": [],
       "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
       "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.3LlG8WAoU73LU1sx"
     },
     {
@@ -702,16 +681,13 @@
         "src": "modules/i-wish-daggerheart-adventure/imgs/Balthor-Duskvale-Token.webp",
         "anchorX": 0.5,
         "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
         "fit": "contain",
         "scaleX": 1,
         "scaleY": 1,
-        "rotation": 0,
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
-      "lockRotation": false,
+      "lockRotation": true,
       "rotation": 0,
       "alpha": 1,
       "disposition": -1,
@@ -758,7 +734,7 @@
         "saturation": 0,
         "contrast": 0
       },
-      "detectionModes": [],
+      "detectionModes": {},
       "occludable": {
         "radius": 0
       },
@@ -805,6 +781,8 @@
       "locked": false,
       "_movementHistory": [],
       "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
       "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.WWlFm9zzkSnZyEl7"
     },
     {
@@ -817,16 +795,13 @@
         "src": "modules/i-wish-daggerheart-adventure/imgs/Egg-of-the-Fallen-God.webm",
         "anchorX": 0.5,
         "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
         "fit": "contain",
         "scaleX": 1,
         "scaleY": 1,
-        "rotation": 0,
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
-      "lockRotation": false,
+      "lockRotation": true,
       "rotation": 0,
       "alpha": 1,
       "disposition": -1,
@@ -873,7 +848,7 @@
         "saturation": 0,
         "contrast": 0
       },
-      "detectionModes": [],
+      "detectionModes": {},
       "occludable": {
         "radius": 0
       },
@@ -920,6 +895,8 @@
       "locked": false,
       "_movementHistory": [],
       "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
       "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.9HnGxXQwd72pGhsu"
     },
     {
@@ -932,16 +909,13 @@
         "src": "modules/i-wish-daggerheart-adventure/imgs/Archer-Guard.Token.webp",
         "anchorX": 0.5,
         "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
         "fit": "contain",
         "scaleX": 1,
         "scaleY": 1,
-        "rotation": 0,
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
-      "lockRotation": false,
+      "lockRotation": true,
       "rotation": 0,
       "alpha": 1,
       "disposition": -1,
@@ -988,7 +962,7 @@
         "saturation": 0,
         "contrast": 0
       },
-      "detectionModes": [],
+      "detectionModes": {},
       "occludable": {
         "radius": 0
       },
@@ -1035,6 +1009,8 @@
       "locked": false,
       "_movementHistory": [],
       "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
       "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.fEjo0ZQ8jloqwebk"
     },
     {
@@ -1047,16 +1023,13 @@
         "src": "modules/i-wish-daggerheart-adventure/imgs/Archer-Guard.Token.webp",
         "anchorX": 0.5,
         "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
         "fit": "contain",
         "scaleX": 1,
         "scaleY": 1,
-        "rotation": 0,
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
-      "lockRotation": false,
+      "lockRotation": true,
       "rotation": 0,
       "alpha": 1,
       "disposition": -1,
@@ -1103,7 +1076,7 @@
         "saturation": 0,
         "contrast": 0
       },
-      "detectionModes": [],
+      "detectionModes": {},
       "occludable": {
         "radius": 0
       },
@@ -1150,6 +1123,8 @@
       "locked": false,
       "_movementHistory": [],
       "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
       "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.l0VC3IKDrBUwpt7b"
     },
     {
@@ -1162,16 +1137,13 @@
         "src": "modules/i-wish-daggerheart-adventure/imgs/Bladed-Guard.Token.webp",
         "anchorX": 0.5,
         "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
         "fit": "contain",
         "scaleX": 1,
         "scaleY": 1,
-        "rotation": 0,
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
-      "lockRotation": false,
+      "lockRotation": true,
       "rotation": 0,
       "alpha": 1,
       "disposition": -1,
@@ -1218,7 +1190,7 @@
         "saturation": 0,
         "contrast": 0
       },
-      "detectionModes": [],
+      "detectionModes": {},
       "occludable": {
         "radius": 0
       },
@@ -1265,6 +1237,8 @@
       "locked": false,
       "_movementHistory": [],
       "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
       "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.Ajq7X5S7GEKNH6w8"
     },
     {
@@ -1277,16 +1251,13 @@
         "src": "modules/i-wish-daggerheart-adventure/imgs/Bladed-Guard.Token.webp",
         "anchorX": 0.5,
         "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
         "fit": "contain",
         "scaleX": 1,
         "scaleY": 1,
-        "rotation": 0,
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
-      "lockRotation": false,
+      "lockRotation": true,
       "rotation": 0,
       "alpha": 1,
       "disposition": -1,
@@ -1333,7 +1304,7 @@
         "saturation": 0,
         "contrast": 0
       },
-      "detectionModes": [],
+      "detectionModes": {},
       "occludable": {
         "radius": 0
       },
@@ -1380,6 +1351,8 @@
       "locked": false,
       "_movementHistory": [],
       "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
       "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.qX7qpocO75RrjqxE"
     },
     {
@@ -1392,16 +1365,13 @@
         "src": "modules/i-wish-daggerheart-adventure/imgs/Archer-Guard.Token.webp",
         "anchorX": 0.5,
         "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
         "fit": "contain",
         "scaleX": 1,
         "scaleY": 1,
-        "rotation": 0,
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
-      "lockRotation": false,
+      "lockRotation": true,
       "rotation": 0,
       "alpha": 1,
       "disposition": -1,
@@ -1448,7 +1418,7 @@
         "saturation": 0,
         "contrast": 0
       },
-      "detectionModes": [],
+      "detectionModes": {},
       "occludable": {
         "radius": 0
       },
@@ -1495,6 +1465,8 @@
       "locked": false,
       "_movementHistory": [],
       "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
       "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.HSY09SbAJDuev2QR"
     },
     {
@@ -1507,16 +1479,13 @@
         "src": "modules/i-wish-daggerheart-adventure/imgs/Bladed-Guard.Token.webp",
         "anchorX": 0.5,
         "anchorY": 0.5,
-        "offsetX": 0,
-        "offsetY": 0,
         "fit": "contain",
         "scaleX": 1,
         "scaleY": 1,
-        "rotation": 0,
         "tint": "#ffffff",
         "alphaThreshold": 0.75
       },
-      "lockRotation": false,
+      "lockRotation": true,
       "rotation": 0,
       "alpha": 1,
       "disposition": -1,
@@ -1563,7 +1532,7 @@
         "saturation": 0,
         "contrast": 0
       },
-      "detectionModes": [],
+      "detectionModes": {},
       "occludable": {
         "radius": 0
       },
@@ -1610,6 +1579,8 @@
       "locked": false,
       "_movementHistory": [],
       "_regions": [],
+      "depth": 1,
+      "level": "defaultLevel0000",
       "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.WRA30mx09gxArdRZ"
     }
   ],
@@ -1617,7 +1588,6 @@
   "notes": [],
   "sounds": [],
   "regions": [],
-  "templates": [],
   "tiles": [],
   "walls": [
     {
@@ -1643,6 +1613,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.jNbzIg2dbG4nuFoa"
     },
     {
@@ -1668,6 +1639,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.it4Re9Ey659rJRUJ"
     },
     {
@@ -1693,6 +1665,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.ZXATG8i7Z8Dpo9rT"
     },
     {
@@ -1718,6 +1691,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.0Tuq8AxAcfa54rIJ"
     },
     {
@@ -1743,6 +1717,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.Lw8QXeCdATZGH1EG"
     },
     {
@@ -1768,6 +1743,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.DJiiH9ho93fAurVM"
     },
     {
@@ -1793,6 +1769,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.3unCtQFbYEInAcSs"
     },
     {
@@ -1818,6 +1795,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.m66AGTxaiFFv18I6"
     },
     {
@@ -1843,6 +1821,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.0j1PWLsHjCdGheQi"
     },
     {
@@ -1868,6 +1847,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.dKFtKVz5TcrhJQf4"
     },
     {
@@ -1893,6 +1873,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.lOgXnLrQMU8Wc6cD"
     },
     {
@@ -1918,6 +1899,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.SRjZ6AfsqYAro9l4"
     },
     {
@@ -1943,6 +1925,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.9Ux8ZhsvyCZu1Y46"
     },
     {
@@ -1968,6 +1951,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.Ir8a5dQzl6K0coZL"
     },
     {
@@ -1993,6 +1977,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.7gr7SCmXn1IRYoRc"
     },
     {
@@ -2018,6 +2003,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.cjHA3I8IFmwOSryM"
     },
     {
@@ -2043,6 +2029,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.5jczWFz6100AUMWS"
     },
     {
@@ -2068,6 +2055,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.CGx3ehNitAshHX9c"
     },
     {
@@ -2093,6 +2081,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.nsWZRoTDvhCVNlEy"
     },
     {
@@ -2118,6 +2107,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.3vTGUOcUT6ZzwGdK"
     },
     {
@@ -2143,6 +2133,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.1lekUH57e5NUGs2v"
     },
     {
@@ -2168,6 +2159,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.7VqWOPNCZTaJRQHm"
     },
     {
@@ -2193,6 +2185,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.EptH2dFh8O25idBw"
     },
     {
@@ -2218,6 +2211,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.KE949syekAUhHgtv"
     },
     {
@@ -2243,6 +2237,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.In98Rx2UqFa0QGlC"
     },
     {
@@ -2268,6 +2263,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.AM6ytcEO1WhD3KhW"
     },
     {
@@ -2293,6 +2289,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.fbsRDkDSzLl3i30p"
     },
     {
@@ -2318,6 +2315,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.BsjqXwAQm5sJtRIQ"
     },
     {
@@ -2343,6 +2341,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.MfCTNl1SBzexGlDa"
     },
     {
@@ -2368,6 +2367,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.SzdnfzX07FvqVe5f"
     },
     {
@@ -2393,6 +2393,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.fgdYTlaxwybmwmIm"
     },
     {
@@ -2418,6 +2419,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.VHqGINutBFQYjIh3"
     },
     {
@@ -2443,6 +2445,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.a5DnX2ZbMdtxdy8P"
     },
     {
@@ -2468,6 +2471,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.XG1kMoTQlXOLIz8T"
     },
     {
@@ -2493,6 +2497,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.F9YxB6x3eGSKErR3"
     },
     {
@@ -2518,6 +2523,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.lLmZsElMvcUHlU7K"
     },
     {
@@ -2543,6 +2549,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.ETvje54wUO3J682f"
     },
     {
@@ -2568,6 +2575,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.2yyWKB1mEKT27ziI"
     },
     {
@@ -2593,6 +2601,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.r112wWKua0t5tUzn"
     },
     {
@@ -2618,6 +2627,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.GAewNiWlVwD72HwO"
     },
     {
@@ -2643,6 +2653,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.fiu3CYLL2p5sNpR4"
     },
     {
@@ -2668,6 +2679,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.6AT6j2ySDYLYg6Ht"
     },
     {
@@ -2693,6 +2705,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.1rJ0E0mFlKrxIzjq"
     },
     {
@@ -2718,6 +2731,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.RYy2GbxEe17qV9kb"
     },
     {
@@ -2743,6 +2757,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.vVUE6D0dz7KYGktF"
     },
     {
@@ -2768,6 +2783,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.ykov0LMIapt2pydO"
     },
     {
@@ -2793,6 +2809,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.LF9xNCNABwDOLe3J"
     },
     {
@@ -2818,6 +2835,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.fc5TgnqBGg8dPssP"
     },
     {
@@ -2843,6 +2861,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.o3VzgI6YEVjvDV5m"
     },
     {
@@ -2868,6 +2887,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.o2xku0s0pZUvt6cd"
     },
     {
@@ -2893,6 +2913,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.G36y9FuVWS48ZZFE"
     },
     {
@@ -2918,6 +2939,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.gcV9iTzcyFLBY0di"
     },
     {
@@ -2943,6 +2965,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.BXeRAJFDxM9NOMuF"
     },
     {
@@ -2968,6 +2991,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.hlQdXEQzl86eNqJ0"
     },
     {
@@ -2993,6 +3017,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.63xmMvBOOqtbSQNt"
     },
     {
@@ -3018,6 +3043,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.eM3YM3DPDo1fya9W"
     },
     {
@@ -3043,6 +3069,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.7kFwt6Tg0UghJzWb"
     },
     {
@@ -3068,6 +3095,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.FY208k5DUAD610Rx"
     },
     {
@@ -3093,6 +3121,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.7PAECskaEmtxP9yt"
     },
     {
@@ -3118,6 +3147,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.3CRms5UMlfeufU28"
     },
     {
@@ -3143,6 +3173,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.nNXH7BWaykEKVtUi"
     },
     {
@@ -3168,6 +3199,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.VXU3X3xSKE9klmnu"
     },
     {
@@ -3193,6 +3225,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.u07tPp88qr7LR8D7"
     },
     {
@@ -3218,6 +3251,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.YTo2c6X94aQZnfQU"
     },
     {
@@ -3243,6 +3277,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.nYOSROJ2K18t50Q7"
     },
     {
@@ -3268,6 +3303,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.tG0UVU1c2TM2gfQ2"
     },
     {
@@ -3293,6 +3329,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.7fzZ4n3y8EKInqkW"
     },
     {
@@ -3318,6 +3355,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.4OfIBSx58ux9pPjl"
     },
     {
@@ -3343,6 +3381,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.trXukKzXO0hbNlQ2"
     },
     {
@@ -3368,6 +3407,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.RAOapgkwaqo6QCaa"
     },
     {
@@ -3393,6 +3433,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.31OZJkmRgu4eMkwy"
     },
     {
@@ -3418,6 +3459,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.q9lJPbf2ybjcys4u"
     },
     {
@@ -3443,6 +3485,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.8WUxCX25exluyIBc"
     },
     {
@@ -3468,6 +3511,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.RRkBxKx4RfDe2ptx"
     },
     {
@@ -3493,6 +3537,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.faBAZ03IjsPQF8tb"
     },
     {
@@ -3518,6 +3563,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.ZNZU8s5WN2PxOLGX"
     },
     {
@@ -3543,6 +3589,7 @@
       },
       "animation": null,
       "flags": {},
+      "levels": [],
       "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.nAbTzDp6C5zwOa9Q"
     }
   ],
@@ -3556,7 +3603,7 @@
     "compendiumSource": "Compendium.i-wish-daggerheart-adventure.i-wish-scenes.Scene.Lm3G6VuaYwxlTUCF",
     "duplicateSource": "Scene.X3yH534P4uxhLfSa",
     "exportSource": null,
-    "coreVersion": "13.348",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
     "systemVersion": "1.0.0",
     "createdTime": 1754831872411,
@@ -3571,6 +3618,65 @@
   "active": false,
   "navOrder": 0,
   "sort": 0,
+  "levels": [
+    {
+      "_id": "defaultLevel0000",
+      "name": "06 - Mountain Chamber",
+      "background": {
+        "color": "#000000",
+        "src": "modules/i-wish-daggerheart-adventure/maps/Mountain-Chamber.jpg",
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "_stats": {
+        "coreVersion": "14.371",
+        "systemId": "daggerheart",
+        "systemVersion": "1.0.0",
+        "createdTime": null,
+        "modifiedTime": null,
+        "lastModifiedBy": null,
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null
+      },
+      "elevation": {
+        "bottom": 0,
+        "top": null
+      },
+      "foreground": {
+        "src": null,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "fog": {
+        "src": null
+      },
+      "textures": {
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "fill",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0
+      },
+      "visibility": {
+        "levels": []
+      },
+      "sort": 0,
+      "flags": {},
+      "_key": "!scenes.levels!Lm3G6VuaYwxlTUCF.defaultLevel0000"
+    }
+  ],
+  "shiftX": 0,
+  "shiftY": 0,
+  "initialLevel": "defaultLevel0000",
+  "transition": {
+    "type": null,
+    "duration": 1500,
+    "activeOnly": false
+  },
   "_key": "!scenes!Lm3G6VuaYwxlTUCF",
-  "levels": []
+  "templates": []
 }
