@@ -10,6 +10,8 @@
 - [Fixed] Text errors in the statblocks.
 - [Added] Roll buttons and loot table links in the journal.
 - [Added] Environments with countdowns for the forest and the mountain, attached to their scenes.
+- [Added] The whole adventure can be imported in one step, with the tokens already linked to their actors.
+- [Changed] The Foundry VTT Tips page explains the import and no longer asks to turn off Automatic Token Rotation.
 
 # 1.0.3
 - Glass Snake is now far more powerful

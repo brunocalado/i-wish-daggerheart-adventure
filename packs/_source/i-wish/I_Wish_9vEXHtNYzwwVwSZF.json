@@ -353,7 +353,7 @@
       "image": {},
       "text": {
         "format": 1,
-        "content": "<h1>Foundry VTT Tips</h1><p></p><h2>Automatic Token Rotation</h2><p>The tokens in this adventure don't work well with the Automatic Token Rotation feature. To disable it:</p><ol><li><p>Go to core settings</p></li><li><p>Uncheck Automatic Token Rotation</p></li></ol><p></p><h2>Scenes</h2><p>Import the scenes from the compendium into your world. You will now have several scenes ready to use for this adventure.</p><p>There will be some invisible actors in the scene. You just need to make them visible when you are ready.</p>"
+        "content": "<h1>Foundry VTT Tips</h1><h2>Import the Adventure</h2><p>Open the Compendium tab, then <strong>I Wish (Adventure)</strong> and <strong>Adventure (I Wish)</strong>. Open the adventure and click the import button. The scenes, actors and journal go to your world together, and the tokens in the scenes are already linked to their actors.</p><p>The other compendiums hold the same content, for when you want only one piece. If you import a scene from there, import its actors too, with the option to keep the document IDs, or its tokens will have no statblock.</p><h2>Scenes</h2><p>There will be some invisible actors in the scene. You just need to make them visible when you are ready.</p><p>The forest and mountain scenes have an environment. Click its icon beside the scene's name to open it and start the countdowns.</p>"
       },
       "video": {
         "controls": true,
