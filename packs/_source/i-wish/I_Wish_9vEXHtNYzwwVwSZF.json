@@ -1,0 +1,443 @@
+{
+  "name": "I Wish",
+  "pages": [
+    {
+      "sort": 100000,
+      "name": "Player Information",
+      "type": "text",
+      "_id": "gdlyqorgumiEfEvJ",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Summary</h1><blockquote><p>A wealthy merchant has been cursed and is doomed to die within a few weeks. The only hope of breaking the curse lies in a legendary artifact said to rest deep within a mountain. With time running out, the merchant is organizing one final expedition to retrieve the item—or die trying. He has summoned a group of remarkable individuals to undertake this perilous mission.</p></blockquote><p></p><h1><span data-anchor=\"character-creation\" style=\"box-sizing:border-box;margin:16px 0px 8px;line-height:1;font-family:Signika, 'Palatino Linotype', sans-serif;font-size:28px;color:rgb(247, 243, 232);text-shadow:none;font-weight:normal;border-width:2px;border-bottom-style:solid;border-bottom-color:rgb(93, 20, 43);user-select:text;cursor:text;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(11, 10, 19, 0.9);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">Character Creation</span></h1><ol><li style=\"box-sizing:border-box;margin-bottom:0.25rem;user-select:text;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0)\"><p style=\"box-sizing:border-box;margin:0.5rem 0px;user-select:text;cursor:text;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0)\"><span style=\"box-sizing:border-box;margin:1rem 0px;padding:0px 0px 0px 1.25rem;user-select:text;scrollbar-width:thin;scrollbar-color:rgb(93, 20, 43) rgba(0, 0, 0, 0);color:rgb(239, 230, 216);font-family:Signika, 'Palatino Linotype', sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:start;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(11, 10, 19, 0.9);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial\">Starting Level: All characters begin the adventure at Level 1.</span></p></li></ol><p></p><h1>Hooks</h1><ul data-path-to-node=\"8,0,1\"><li><p data-path-to-node=\"8,0,1,0,0\"><strong data-path-to-node=\"8,0,1,0,0\" data-index-in-node=\"0\">The Lure of Gold:</strong> You are in dire need of coin, and Balthor’s purse is known to be heavy.</p></li><li><p data-path-to-node=\"8,0,1,1,0\"><strong data-path-to-node=\"8,0,1,1,0\" data-index-in-node=\"0\">The Arcane Hunt:</strong> Rumors say he seeks a relic of legend—a one-of-a-kind artifact brimming with magical power.</p></li><li><p data-path-to-node=\"8,0,1,2,0\"><strong data-path-to-node=\"8,0,1,2,0\" data-index-in-node=\"0\">A Proven Ally:</strong> Having crossed paths with Balthor Duskvale before, you know him to be a fair dealer and a powerful friend to have in your corner.</p></li><li><p data-path-to-node=\"8,0,1,3,0\"><strong data-path-to-node=\"8,0,1,3,0\" data-index-in-node=\"0\">First Steps:</strong> You are eager to forge your path as an adventurer; a contract for a wealthy merchant is the ideal springboard for your career.</p></li></ul><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "kZvPyD8X8K9cPBos": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "daggerheart",
+        "systemVersion": "2.13.1",
+        "lastModifiedBy": "YUtlcC1DVzkirPaJ",
+        "modifiedTime": 1767897637023
+      },
+      "_key": "!journal.pages!9vEXHtNYzwwVwSZF.gdlyqorgumiEfEvJ"
+    },
+    {
+      "sort": 200000,
+      "name": "Act 1 – The Merchant’s Offer",
+      "type": "text",
+      "_id": "yTTn5QB8ipECcrc3",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>A Lavish Feast</h1><p>Scene: The Manor or The Manor Day</p><p>The group begins the adventure seated around a grand dining table in an extraordinary mansion. The table is overflowing with delicious food and rare wines. Read the following description aloud:</p><blockquote><p>As you enter the opulent dining hall, your senses are immediately overwhelmed. A long mahogany table stretches before you, covered in embroidered cloth and glittering silverware. Platters of roasted meats, exotic fruits, steaming pastries, and rare delicacies from distant lands fill every inch of space. Crystal decanters hold deep red wine and golden liquors that sparkle in the candlelight. The scent is intoxicating—rich spices, fresh bread, and sweet desserts blend into a warm, welcoming aroma. The soft hum of string music drifts from somewhere unseen, and a massive chandelier casts a gentle glow over the entire scene. This is no ordinary meeting—this is a banquet fit for royalty.</p></blockquote><p></p><h1>The Merchant’s Proposition</h1><p>The wealthy merchant sits at the head of the table, with the captain of his guard (<strong>Captain Varek Thorne</strong>) standing behind him—a tall, broad-shouldered man whose presence commands attention. If needed, the captain can call for reinforcements, and the guards will promptly respond.</p><p>The merchant gestures politely toward the seats.</p><blockquote><p>“Please, make yourselves comfortable, my friends.”</p></blockquote><p>He stands, his expression serious, and begins to speak in a calm but urgent tone:</p><blockquote><p>“Welcome, all of you. My name is <strong>Balthor Duskvale</strong>. I’m a man who values time, and I won’t waste yours. You’ve been summoned here because each of you comes highly recommended—for your unique skills and remarkable talents. And I need a group of exceptional individuals.</p><p>The truth is… I have only a few weeks to live. I’ve been cursed—afflicted by a dreadful magic that has set the date of my death.”</p></blockquote><p>He pulls at the collar of his fine shirt, revealing a black, sickly mark creeping along his skin—its unnatural hue a clear sign of corruption.</p><blockquote><p>“After extensive research and consultations with many skilled diviners, I found only one possible way to break the curse: a legendary artifact—some say a mere myth. But I have uncovered what I believe to be its true location.</p><p>That is why you are here. If you help me retrieve this item, I will reward you handsomely.”</p></blockquote><p>He nods to his captain, who turns and gives a signal. Moments later, two guards enter the room carrying a heavy chest. With a groan, they set it down and lift the lid—revealing a hoard of gold coins, gleaming to the brim.</p><p>The merchant smiles slightly and adds:</p><blockquote><p>“I trust this shows I’m serious.”</p></blockquote><p>The players are now free to ask questions.</p><p></p><h1>What Does Balthor Duskvale Know?</h1><p>Balthor Duskvale will respond to the following questions as outlined below:</p><h3>What is the artifact?</h3><p>“It is a Crystal Egg said to cure any curse. I do not know exactly how it works—but I do know, with absolute certainty, that it can lift the one that’s killing me.”</p><p></p><h3>Where is the artifact?</h3><p>“It lies about a week’s journey from here, hidden deep within the Blackvein Ridge.”</p><p></p><h3>How do you know about the artifact?</h3><p>I hired scholars who conducted extensive research and consulted notable diviners. Both confirmed that such an object does indeed exist.</p><p></p><h3>Who cursed you?</h3><p>Balthor grows silent, his expression darkening.</p><p>“That is not something I will speak of.”</p><p>(A Presence check of 15 is required to persuade him to reveal the truth.)</p><p>“I purchased a plot of land near the city and began construction on a large warehouse. My workers informed me that there was an old sanctuary on the site—dedicated to the god Thal’Zuur. I went to inspect it myself. The sanctuary was long abandoned, in ruins.</p><p>So, I gave the order to tear it all down.</p><p>The night after its destruction, I had a dream… or perhaps a vision. A creature of shadows lifted me into the air—I couldn’t breathe. As I choked, it spoke in a voice like burning coals: ‘You will die within one year.’</p><p>Since that night, a black mark has been spreading across my chest.</p><p>And now... this is my last chance to find salvation.”</p><p></p><h3>What do you need us to do?</h3><p>“You are to face all the dangers on our behalf — that's what you're being paid for. It's also your responsibility to guide us through the paths. I’ll be traveling with my personal guard—but make no mistake, they are not here to fight for you. Their only duty is to ensure my safety should I come under threat.”</p><p></p><h3>Are you coming with us?</h3><p>Yes, I will go with you, and I'll be bringing my personal guards, whose sole function is to protect me.</p><p></p><h3>What are we going to need?</h3><p>I am already bringing various supplies for the expedition: rations, torches, oil lamps, ropes, and other exploration gear. Feel free to take what you need from our common stock, but you must do so before we depart. The equipment reserved for the guards is for their exclusive use.</p><p></p><h3>Can you pay more?</h3><p>Balthor Duskvale is visibly taken aback by the question, as his offer was already quite generous — he promised a small fortune for the group’s services. However, if the players present a compelling argument, he may be persuaded to raise the reward with a Presence check (DC 20).</p><p></p><h1><em data-start=\"589\" data-end=\"615\">Feast Before the Journey</em></h1><p data-start=\"617\" data-end=\"890\">After the group finishes clearing up all their questions with Balthor Duskvale, he rises calmly and announces that he will retire for the night, as their departure is early in the morning. Before leaving, he encourages the group to enjoy the feast to their hearts’ content.</p><p data-start=\"892\" data-end=\"1072\">As the characters dine, Captain Varek Thorne remains standing, watchful and silent. Around him, several of his guards stay alert, their eyes scanning the room for anything unusual.</p><p>This is a good moment for the group to discuss the details of the job or to strengthen their bonds over food, drinks, and conversation. Should they desire privacy, they can request it from the captain, which will require a Presence check with a difficulty of 10.</p><p></p><h1>Acceptance and Departure</h1><p>If the party accepts the offer, they are invited to spend the night in the mansion. The expedition will set out at first light the following morning.</p><p>Before departure, Balthor Duskvale offers the group a chance to equip themselves with some useful items for the journey, such as ropes, pitons, climbing tools, travel rations, and other basic travel equipment.</p><p>In addition to the supplies, each player may roll on two tables to receive one item from each:</p><p>Loot Table: Roll [[/r 1d12]]</p><p>Consumables Table: Roll [[/r 1d12]]</p><p></p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "kZvPyD8X8K9cPBos": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.347",
+        "systemId": "daggerheart",
+        "systemVersion": "2.13.1",
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!9vEXHtNYzwwVwSZF.yTTn5QB8ipECcrc3"
+    },
+    {
+      "sort": 300000,
+      "name": "Act 2 – Journey Through Peril",
+      "type": "text",
+      "_id": "4tZQxvZfnLuCx3jg",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Into the Wilds of Blackvein</h1><p>As the sun rises, the group sets out toward the Blackvein Ridge. The journey will take a full week. Balthor Duskvale provides horses for everyone in the party. Accompanying them are six guards and their commander, <strong>Captain Varek Thorne</strong>.</p><p>The travel is grueling. The horses are pushed to their limits, and the relentless pace wears down even the hardiest travelers. By the time they reach the edge of the dense forest surrounding the mountains, each party member gains 2 stress.</p><p>From here on, the group must proceed on foot through the thick wilderness.</p><p>Forest’s Edge Description:</p><blockquote><p>The road ends abruptly at a wall of towering trees. The forest seems ancient—its trunks wide and twisted, its canopy thick enough to dim the morning sun. Moss carpets the ground, muffling footsteps, while gnarled roots twist like sleeping serpents beneath the undergrowth. A heavy silence hangs in the air, broken only by the distant call of unseen creatures. The path forward is unclear, and the forest ahead feels less like a place and more like something alive—watching, waiting.</p></blockquote><p></p><h1>Relentless March</h1><p>Scene: Blackvein Forest Frontier</p><p>Balthor Duskvale insists that the group continue pressing forward without delay. He refuses to stop unless the party can persuade him with a Presence check (15).</p><p>If the group succeeds and takes their first rest, it is soon interrupted by an attack:</p><blockquote><p>A sudden, high-pitched buzzing fills the air as a swarm of giant mosquitoes descends from the canopy above, drawn by the scent of blood and exhaustion.</p></blockquote><h2>Encounter</h2><p>Captain Varek Thorne immediately orders the guards into formation around Balthor Duskvale, creating a defensive perimeter.</p><p>The task of dealing with the creatures falls entirely to the party.</p><p>7x GIANT MOSQUITOES - @UUID[Compendium.i-wish-daggerheart-adventure.actors-i-wish.Actor.pW2V41yxZUDJbGf2]{Giant Mosquitoes}</p><img src=\"modules/i-wish-daggerheart-adventure/imgs/Giant-Mosquitoes.webp\" height=\"200\" /><p></p><h1>Through the Wilds</h1><p>Scene: Blackvein Forest River or Blackvein Deep Forest</p><p>The party must now navigate the dense forest to reach the base of Blackvein Ridge.</p><p>This is a progress countdown (6) — representing the time and obstacles between the group and the mountain’s edge. Use a consequence countdown loop (3) to track when bad things will happen. The difficult for the test is 15.</p><p>The forest crossing may take several days, as there are no clear paths, only thick undergrowth and tangled terrain.</p><p>Many things can go wrong along the way — from natural hazards to unexpected encounters.</p><p>Upon entering the woods, the party gets the distinct feeling of being watched by unseen eyes among the leaves. The forest seems to hold its breath, and every shadow seems to stir.</p><p>The first consequese should be the defenders of the forest.</p><p>1. The Imminent Ambush</p><p>Call for the players to make an Instinct test (difficulty 20) to perceive the nature of the threat.</p><p>Success: The party perceives the imminent ambush. They spot the figures of the forest defenders moving through the trees and can initiate the confrontation (or the conversation) on their own terms, without being at a disadvantage.</p><p>Failure: The creatures of the forest emerge from all sides. The party is caught by surprise and finds itself surrounded, at a clear tactical disadvantage.</p><p>2. The Negotiation</p><p>The defenders are hostile to intruders, but they are not irrational. If the party attempts a peaceful and respectful approach, they can make a Presence test (difficulty 10) to initiate a dialogue.</p><p>Success: The defenders lower their weapons, willing to listen.</p><p>Failure: They see the attempt at dialogue as a trick. They attack immediately.</p><p>If a dialogue is established, the defenders will demand that the party leaves. To gain permission to pass through, the players must convince them of their good intentions with a new Presence test.</p><p>The difficulty is 10 if the party offers a meaningful gift or shows great respect for the forest.</p><p>Otherwise, the difficulty is 15.</p><p>Final Outcomes</p><p>Success on the Final Test: The defenders grant safe passage, perhaps even offering a guide or a warning about other dangers ahead.</p><p>Failure on the Final Test: The defenders' patience runs out. The party must either fight or flee. If they choose to flee, they will be relentlessly hunted as long as they remain in the forest's territory.</p><p></p><h2>Defenders of the Forest Encounter</h2><h3>Environment</h3><p>@UUID[Compendium.i-wish-daggerheart-adventure.actors-i-wish.Actor.nOwgTG5ZYgzAbVXB]{Ambushed}</p><h3>Tactics and Morale</h3><p>The Defenders of the Forest will fight bravely to drive out the invaders. However, if their leader, the Young Dryad, is defeated, the remaining defenders can be convinced to withdraw with a successful DC 15 Intimidation (Presence) check.</p><h3>Treasure</h3><p>The Sylvan Soldiers carry pouches with various items. If the players search the bodies of defeated soldiers, they can make two rolls on the Loot Table to find two items in total. The result of each roll is determined by 2d12.</p><h3>Party</h3><p>4x MINOR TREANT - @UUID[Compendium.i-wish-daggerheart-adventure.actors-i-wish.Actor.iMNhvZiPNgkRGWv2]{Minor Treant}</p><p>5x SYLVAN SOLDIER - @UUID[Compendium.i-wish-daggerheart-adventure.actors-i-wish.Actor.IGbZ4CG2ohJOm7O8]{Sylvan Soldier}</p><p>1x YOUNG DRYAD - @UUID[Compendium.i-wish-daggerheart-adventure.actors-i-wish.Actor.hlDYmDreqG39xXJx]{Young Dryad}</p><p></p><h1>The Ascent Begins</h1><p>Scene: Blackvein Ridge Cave Entrance</p><p>When the party finally reaches the base of the mountain, a new challenge awaits: a steep and dangerous cliff face blocks their path upward.</p><p>Fortunately, Balthor Duskvale has come prepared. He provides the group with climbing gear—ropes, pitons, and harnesses—for everyone. However, he insists that the party ascend first and secure the path before he follows.</p><p>The climb can be attempted as a Group Check if everyone climbs together, or as an Individual Test if only one character volunteers to go ahead and set the pitons.</p><p>As soon as the first character reaches the top, they are ambushed by a Glass Snake—a nearly invisible predator camouflaged against the stone, waiting for prey.</p><h2>Encounter</h2><p>1x Glass Snake - @UUID[Compendium.i-wish-daggerheart-adventure.actors-i-wish.Actor.dlBnA2y4MTVTN85S]{Glass Snake}</p><img src=\"modules/i-wish-daggerheart-adventure/imgs/Glass-Snake.webp\" height=\"200\" /><p></p><h1>Into the Heart of the Mountain</h1><p>Once the threat is dealt with, the group discovers a cave entrance that leads into the depths of the mountain. From here, they begin a new journey—one that plunges them into complete and utter darkness.</p><p>Cave Entrance Description:</p><blockquote><p>The wind howls softly as the group approaches the cave’s gaping mouth, carved into the stone like a wound in the earth. The sunlight fades quickly at the threshold, giving way to a suffocating blackness beyond. As the first foot crosses into the shadow, a sudden flurry of motion erupts—a swarm of bats screeches and bursts outward, disturbed by the intruders. They spiral overhead, wings slicing through the air before vanishing into the sky.</p><p>The cold, damp air from within carries the scent of stone, moss, and something far older—a silence untouched by light for ages. The cave waits.</p></blockquote>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "kZvPyD8X8K9cPBos": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.347",
+        "systemId": "daggerheart",
+        "systemVersion": "2.13.1",
+        "lastModifiedBy": "YUtlcC1DVzkirPaJ",
+        "modifiedTime": 1754933941076
+      },
+      "_key": "!journal.pages!9vEXHtNYzwwVwSZF.4tZQxvZfnLuCx3jg"
+    },
+    {
+      "sort": 400000,
+      "name": "Act 3 – The Depths of the Mountain",
+      "type": "text",
+      "_id": "TYwq7z343auQe1Sf",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Exploring the Depths</h1><p>Scene: Mountain</p><p>The players must find a way to deal with the oppressive darkness. <strong>Balthor Duskvale</strong> has equipped his guards with oil lanterns, but once the descent begins, he insists that the group take the lead in the exploration.</p><p>Navigating the caves is a daunting task, as countless paths stretch into total darkness, each one looking exactly like the last. The players must complete a progress countdown (6) to locate the main chamber, while a consequence countdown loop (3) tracks the chance of the group encountering a threat along the way.</p><p></p><h2>Possible Encounters</h2><p>3x Giant Scorpion - @UUID[Compendium.i-wish-daggerheart-adventure.actors-i-wish.Actor.0Pm8g0l5RUNjBz1f]{Giant Scorpion}</p><p>Or</p><p>2x Cave Ogre - @UUID[Compendium.i-wish-daggerheart-adventure.actors-i-wish.Actor.VOOKczzN2CED9DUn]{Cave Ogre}</p><p>Or</p><p>5x Green Ooze - @UUID[Compendium.i-wish-daggerheart-adventure.actors-i-wish.Actor.yXLf69nSTrWdp9zH]{Green Ooze}</p><p></p><h1>The Voice in the Dark</h1><p>As soon as the group enters the cave, a mysterious voice echoes in their minds.<br data-start=\"948\" data-end=\"951\" />It is the fallen god, imprisoned within the crystal egg, reaching out telepathically to each character with seductive promises — offering them the very thing they desire most.</p><p data-start=\"1128\" data-end=\"1276\">Even Captain Varek Thorne is approached, and the offer he receives is so compelling that he will eventually betray the merchant when the time is right.</p><p data-start=\"1278\" data-end=\"1385\">The god does not answer questions. His communication is one-sided, manipulative, and full of hidden intent.</p><h4 data-start=\"1387\" data-end=\"1428\">Example of the fallen god’s whisper:</h4><p data-start=\"1429\" data-end=\"1559\"><em data-start=\"1429\" data-end=\"1559\">\"You, whose greatest desire is to live forever... I can grant you what your heart longs for. All you need to do is set me free.\"</em></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "kZvPyD8X8K9cPBos": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.347",
+        "systemId": "daggerheart",
+        "systemVersion": "2.13.1",
+        "lastModifiedBy": "YUtlcC1DVzkirPaJ",
+        "modifiedTime": 1754847698053
+      },
+      "_key": "!journal.pages!9vEXHtNYzwwVwSZF.TYwq7z343auQe1Sf"
+    },
+    {
+      "sort": 500000,
+      "name": "Act 4 – The Guardian of the Egg",
+      "type": "text",
+      "_id": "20rSXh9lvsmkEohD",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>The Manifestation of the Keeper of Secrets</h1><p>Scene: Mountain Chamber</p><p>As the group reaches the main chamber, they witness a chilling event: the Keeper of Secrets begins to manifest before them.</p><blockquote><p>The shadows clinging to the cavern walls start to stir, shifting and sliding as if alive. In silence, they converge toward the center of the room. Slowly, they take shape — forming a tall, faceless humanoid figure. Where a face should be, there is only a smooth, featureless void.</p><p>The chamber is utterly lightless, save for the flickering glow of the group's torches and oil lamps. The dim light dances across the figure’s form, casting eerie silhouettes as the shadow-being watches them in perfect, motionless silence.<br /></p></blockquote><h1>The Guardian Speaks</h1><p>The Keeper of Secrets then speaks, and his voice echoes ominously throughout the cavern:</p><p>“Intruders… you flirt with death. Leave now, or be destroyed.”</p><p>It is possible to speak with the Keeper of Secrets, but he never offers direct answers. His words are cryptic, laced with mystery and layered meanings. Here’s what he might say:</p><p>Who are you?</p><p>\"I am the Keeper of Secrets. My purpose is to guard what dwells within the Crystal Egg.\"</p><p>What is the Crystal Egg?</p><p>\"The Crystal Egg is a prison. It contains what can no longer be named.\"</p><p>Who is imprisoned inside the crystal?</p><p>\"Before what is… he was.\"</p><p>Where is the Crystal Egg?</p><p>\"The shadows are guarding it.\"</p><p>How long have you been here?</p><p>\"I have been here for ages.\"</p><p>Can you give us the Crystal Egg?</p><p>\"I exist to protect it. I will not let anyone take it.\"</p><p></p><p>If the group refuses to retreat or chooses to attack, the Keeper of Secrets will fight to the bitter end.</p><p></p><h2>Encounter</h2><h3>Tactics and Morale</h3><p>The Secret-keeper fights to the death to protect the crystal egg. Once combat begins, it is impossible to convince it to stop or surrender. However, its vigil is restricted to this chamber; it will not pursue characters who choose to flee.</p><h3>Treasure</h3><p>Other adventurers have tried their luck against the guardian and failed, leaving their bodies scattered about the chamber. The players can search the remains and make one roll on the Loot Table to find an item. The result of the roll is determined by the sum of [[/r 3d12]].</p><h3>Party</h3><p>1x Secret-keeper - @UUID[Compendium.i-wish-daggerheart-adventure.actors-i-wish.Actor.IFASOQw9BAkOrwi0]{Secret-Keeper}</p><p><span style=\"color:rgb(240, 240, 224);font-family:Signika, 'Palatino Linotype', sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:left;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(11, 10, 19, 0.84);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">3x Demonic Hound - @UUID[Compendium.i-wish-daggerheart-adventure.actors-i-wish.Actor.iQyN9GND4a2YYTix]{Demonic Hound Pack}</span></p><p><span style=\"color:rgb(240, 240, 224);font-family:Signika, 'Palatino Linotype', sans-serif;font-size:14px;font-style:normal;font-variant-ligatures:normal;font-variant-caps:normal;font-weight:400;letter-spacing:normal;orphans:2;text-align:left;text-indent:0px;text-transform:none;widows:2;word-spacing:0px;-webkit-text-stroke-width:0px;white-space:normal;background-color:rgba(11, 10, 19, 0.84);text-decoration-thickness:initial;text-decoration-style:initial;text-decoration-color:initial;display:inline !important;float:none\">1x Minor Demon (it must be summoned) - @UUID[Compendium.i-wish-daggerheart-adventure.actors-i-wish.Actor.j8Z01TI5ww9j2yuO]{Minor Demon}</span></p><p></p><h1>The Emergence of the Crystal Egg</h1><p>Once he is destroyed, the shadows around the chamber begin to tremble, as if disturbed by an unseen force. Then, in the center of the silent hall, something begins to appear…</p><blockquote><p>A crystal egg, nearly two meters tall, hovers gently above the ground. Its surface is translucent, perfectly smooth and cold to the touch, radiating a steady white glow — soft, yet impossible to ignore. Within, vague shapes drift slowly, as if something ancient and powerful were dreaming inside.</p></blockquote><img src=\"modules/i-wish-daggerheart-adventure/imgs/Egg-of-the-Fallen-God.webp\" height=\"300\" /><p></p><h1>The Final Temptation</h1><p>The fallen god within the crystal then speaks to each member of the group individually, whispering into their minds and offering to grant their deepest desire — in exchange for his freedom.</p><p>But before anyone can act... proceed to the next act.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "kZvPyD8X8K9cPBos": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.347",
+        "systemId": "daggerheart",
+        "systemVersion": "2.13.1",
+        "lastModifiedBy": "YUtlcC1DVzkirPaJ",
+        "modifiedTime": 1754847728750
+      },
+      "_key": "!journal.pages!9vEXHtNYzwwVwSZF.20rSXh9lvsmkEohD"
+    },
+    {
+      "sort": 600000,
+      "name": "Act 5 – Betrayal in the Dark",
+      "type": "text",
+      "_id": "xfwqP741YkmZ76od",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>The Price of Eternity</h1><p>The moment the Keeper of Secrets falls and the Crystal Egg is revealed, Captain Varek Thorne makes his move. With a swift motion, he uses the pommel of his sword to strike Balthor Duskvale on the head, knocking him unconscious. He immediately orders his guards to contain the party, with instructions to attack at the slightest sign of resistance.</p><p>Ignoring the group, Varek advances towards the egg, his eyes fixed on the artifact. He has received a promise he cannot ignore: the chance to obtain his deepest desire, immortality, and he intends to seize it at any cost.</p><p>Thorne's guards have also been tempted by promises, but their fear of the captain keeps them in check. However, the party can attempt to turn them against their master by appealing to their own desires or to any loyalty they might have for Balthor Duskvale, who is known to be a good employer. To do this, players must reason with the guards and make a Presence check. The test's difficulty is equal to the guards' own difficult, and the roll is made at a disadvantage due to Captain Thorne's intimidating presence.</p><p>Varek Thorne cannot be swayed; his ambition is absolute. He will approach the Crystal Egg and attempt to shatter it with a violent strike from his sword. If he succeeds, the fallen god dwelling within the artifact will be freed and, in its final act, grant the captain's wish. Instantly, Thorne becomes immortal, immune to all forms of damage. Satisfied, he will then attempt to leave, ignoring everyone. He will only fight if he is prevented from leaving.</p><p></p><h1>The Moment of Truth</h1><p>Facing Captain Thorne and his guards is the most straightforward choice, but also the most perilous. The party is exhausted after their battle with the Guardian, and another fight could be fatal.</p><p>An alternative approach would be to persuade or intimidate the guards. Appealing to their loyalty to Balthor or to their own desires could turn the tables without further bloodshed.</p><p>The third path is a desperate race to shatter the Crystal Egg before the captain can. If the party manages to break the egg first, the wish will be theirs, but the reaction of a freed god is unpredictable.</p><blockquote><p>GM Note: Refer to \"Crystal Egg\" section for details on its properties and the consequences of breaking it.</p></blockquote><p></p><h2>Encounter</h2><p>Captain Thorne - @UUID[Compendium.i-wish-daggerheart-adventure.actors-i-wish.Actor.9asyHV8Upl2xLjSa]{Captain Varek Thorne}</p><p>3 Archer Guard - @UUID[Compendium.i-wish-daggerheart-adventure.actors-i-wish.Actor.GGp69Wkdl151RPAu]{Archer Guard}</p><p>3 Bladed Guard - @UUID[Compendium.i-wish-daggerheart-adventure.actors-i-wish.Actor.tZwu0fw2WMTLApo7]{Bladed Guard}</p><p>Crystal Egg - @UUID[Compendium.i-wish-daggerheart-adventure.actors-i-wish.Actor.4TKDXYy68pPMtPkq]{Crystal Egg}</p><p>Balthor Duskvale - @UUID[Compendium.i-wish-daggerheart-adventure.actors-i-wish.Actor.xvn1B3SOZWipkvlz]{Balthor Duskvale}</p><p></p><p></p><p></p><p></p><p></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "kZvPyD8X8K9cPBos": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.347",
+        "systemId": "daggerheart",
+        "systemVersion": "2.13.1",
+        "lastModifiedBy": "YUtlcC1DVzkirPaJ",
+        "modifiedTime": 1754848572837
+      },
+      "_key": "!journal.pages!9vEXHtNYzwwVwSZF.xfwqP741YkmZ76od"
+    },
+    {
+      "sort": 700000,
+      "name": "Crystal Egg",
+      "type": "text",
+      "_id": "brwh3yZLZXCCb1hz",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>The Egg of the Fallen God</h1><img src=\"modules/i-wish-daggerheart-adventure/imgs/Egg-of-the-Fallen-God.webp\" height=\"300\" /><p>Ages ago, a deity of immense power was betrayed and imprisoned. Their punishment was twofold: first, they were exiled to the mortal realm; second, their very essence was sealed inside a Crystal Egg. The artifact has remained hidden for millennia, its location zealously protected by the Keeper of Secrets, who eliminated all who dared to approach.</p><p>The true identity and future intentions of this fallen god are left to the Game Master's (GM) discretion. To free them, the Crystal Egg must be destroyed (see the object's stat block below). Upon being freed, the god, in an act of gratitude or obligation, will grant a single, powerful wish to their liberator.</p><p>@UUID[Compendium.i-wish-daggerheart-adventure.actors-i-wish.Actor.4TKDXYy68pPMtPkq]{Crystal Egg}</p><p>The Rule of the Final Blow: The granting of the wish is strict. It will be bestowed only upon the individual who delivers the final blow to the Egg's hit points (HP). It does not matter who dealt the most damage; only the final blow counts.</p><p>The god's power is vast, capable of altering reality in astounding ways, but it is not infinite. Wishes that could unravel the fabric of existence may be beyond its reach or come with catastrophic consequences.</p><p>Below is a list of possible wishes:</p><ul><li><p>Immortality: The character becomes immune to death from aging, disease, or injury.</p></li><li><p>Wealth: Mountains of gold, jewels, and noble titles appear, making the character one of the wealthiest figures in the realm.</p></li><li><p>Resurrection: A soul, no matter how long lost, is brought back to life in a healthy body.</p></li><li><p>Death: A target, no matter how powerful or protected, dies instantly, their soul sent to oblivion.</p></li></ul><p></p><h1>Determining the Wish</h1><p>The artifact's power fulfills the deepest, truest desire residing in the character's heart at the moment the egg is broken.</p><p>There may be situations where a character has multiple strong, conflicting desires. For example, they might ardently wish to bring a fallen ally back to life, but also covet immortality for themselves.</p><p>In these cases, the resolution is up to the GM and the player, with two main options:</p><ul><li><p>Player's Declaration: The player declares which of the desires is, in fact, the most dominant for their character in that situation. This is the recommended option for stronger storytelling.</p></li><li><p>Dice Roll: If the player and GM agree that indecision is a core part of the character, a dice roll (such as a coin flip) can be used to determine which wish manifests.</p></li></ul>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "kZvPyD8X8K9cPBos": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.347",
+        "systemId": "daggerheart",
+        "systemVersion": "2.13.1",
+        "lastModifiedBy": "YUtlcC1DVzkirPaJ",
+        "modifiedTime": 1754849884262
+      },
+      "_key": "!journal.pages!9vEXHtNYzwwVwSZF.brwh3yZLZXCCb1hz"
+    },
+    {
+      "sort": 800000,
+      "name": "NPCs",
+      "type": "text",
+      "_id": "wSQpJxfbDcpEwNeA",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Balthor Duskvale</h1><img src=\"modules/i-wish-daggerheart-adventure/imgs/Balthor-Duskvale.webp\" height=\"300\" /><p></p><h3>Physical Description</h3><p>At 43, Balthor Duskvale carries the quiet confidence of a man who has built his fortune through both wit and will. He is a man of middling height with a sturdy, well-kept build that speaks to a life of comfort without lapsing into decadence. His face, framed by neatly trimmed, dark brown hair touched with distinguished grey at the temples, is beginning to show the fine lines of a life spent negotiating and contemplating.</p><p>His hazel eyes are sharp and discerning, quick to assess a situation or a person, but they often hold a warm, gentle glimmer, especially when he smiles. He keeps his beard short and well-groomed, lending him an air of respectability and seriousness.</p><p>Balthor dresses in the attire of a nobleman, but with a merchant's practicality. He favors clothes of fine make and rich, earthy colors—a deep forest green doublet over a cream-colored linen shirt, dark woolen trousers, and high-quality leather boots suitable for travel. He wears no garish jewels, only a heavy silver signet ring on his right hand bearing the crest of his house: a valley silhouetted against a setting sun.</p><p></p><h3>Personality &amp; Mannerisms</h3><p>True to his reputation, Balthor is a thoroughly polite and decent man. His voice is calm and measured, and he possesses the rare talent of making even the most hardened sellsword feel respected in his presence. He believes that civility is not a weakness but a tool, allowing for clearer communication and better deals.</p><p>His goodness is not one of naive idealism, but of pragmatic principle. He believes that fair deals, honest words, and loyalty are the cornerstones of a successful—and peaceful—life. He is a generous employer who sees his guards and associates not as disposable assets, but as valued partners, a fact that has earned him considerable loyalty. He will always pay what he promised and will often add a bonus for a job well done.</p><p>Beneath his gentle exterior, however, lies a shrewd and calculating mind. He is an exceptional judge of character and misses little. While he abhors violence and will always seek a diplomatic solution first, he is not a man to be underestimated. He understands that a contract is only as strong as the person who signs it, and he protects his investments—and his people—with quiet determination. In essence, Balthor Duskvale is the kind of man who would offer you a fair price for your goods, share a drink with you to seal the deal, and then hire you for a dangerous job, all while ensuring you have the best possible chance of coming back alive.</p><p></p><h1>Captain Varek Thorne</h1><img src=\"modules/i-wish-daggerheart-adventure/imgs/Captain-Varek-Thorne.webp\" height=\"300\" /><p></p><h3>Physical Description</h3><p>At 28, Captain Varek Thorne possesses a dangerous combination of youthful vigor and a veteran's weary eyes. He is tall and leanly muscled, built for endurance and brutal efficiency, carrying himself with a predator's coiled stillness. His hair is the color of dark iron, cut short and practical, often matted with the sweat of a helm.</p><p>His face is sharp and angular, with a strong jaw that is often set in a firm, unreadable line. His skin is pale, a stark contrast to the grime of battle, and the most striking feature is a thin, white scar that cuts through his left eyebrow—a permanent reminder of a battle won at a cost. His eyes are a cold, piercing grey, and they seem to absorb more light than they reflect, holding no warmth, only a constant, calculating assessment of his surroundings.</p><p>Varek is rarely seen out of his heavy steel plate armor. It is a masterwork of function over form, bearing numerous dents, scratches, and the scorch marks of past battles. He moves with a purpose and economy of motion that belies the armor's weight, his posture always straight and commanding, whether on the battlefield or in a war tent.</p><p></p><h3>Personality &amp; Mannerisms</h3><p>Varek is the epitome of a pragmatist. He views the world not in terms of right and wrong, but in terms of assets, threats, and objectives. Sentiment, honor, and loyalty are luxuries he discarded long ago on some forgotten battlefield. He is respected by his subordinates for his tactical genius and his uncanny ability to achieve victory, but he is feared for the cold calculus with which he does so. He will sacrifice a pawn—or a king—to win the war, and his soldiers know it.</p><p>Having witnessed countless deaths, from heroic charges to the slow, undignified decay of camp sickness, Varek is a man devoid of illusions. He is quiet, speaking only when necessary, and his voice is a low, gravelly monotone that carries authority without needing to be raised. His humor, on the rare occasions it appears, is as black as a grave.</p><p>Beneath this iron-clad exterior lies a profound and deeply hidden terror. His greatest fear is not a dragon or a rival army, but the inevitable march of time. The thought of his body weakening with age, succumbing to disease, or dying a slow, helpless death haunts him. This fear of mortality is the silent engine driving all his ambitions; to him, old age is the one enemy that skill and strategy cannot defeat, and he is desperate to find a weapon against it.</p><p>As a warrior, he is exceptionally skilled. There are no flourishes in his style, only lethal efficiency. He fights not with rage, but with a chilling focus, exploiting every opening with brutal precision. This pragmatic approach makes him a fearsome commander and a dangerously unpredictable ally.</p><p></p><h1>Keeper of Secrets</h1><img src=\"modules/i-wish-daggerheart-adventure/imgs/Keeper-of-Secrets.webp\" height=\"300\" /><p>The Guardian of Secrets manifests as a tall, slender, and unnaturally elongated humanoid figure. Its body is not made of flesh but appears to have the consistency of solidified smoke or black silk, with edges that flicker and fray into wisps of shadow, making its precise form difficult to fix upon.</p><p>Its arms are long, ending in thin, tapered, claw-like fingers composed of the same dark substance. The most terrifying feature is its head: where a face should be, there is only a perfect, smooth, and polished oval void. This featureless surface does not reflect light but seems to absorb it entirely, creating an absolute emptiness that gives the unnerving impression of being watched by something without eyes.</p><p></p><h1>Guards</h1><h2>Bastian, the Wall</h2><p>A burly man with broad shoulders and an impassive expression. Bastian rarely speaks, preferring to communicate with grunts and a piercing gaze that has defused many problems before they even began. </p><p></p><h2>Kaelen, the Hawk</h2><p>Lean, agile, and with incredibly sharp eyes, Kaelen is the group's scout. His specialty is the bow and arrow, and his precision is legendary among those who know him.</p><p></p><h2>Renna, the Silent Blade</h2><p>Of medium height and fluid movements, Renna blends easily into a crowd, appearing more like a common traveler than a guard. This is precisely what makes her so dangerous. Armed with two short daggers, she is an expert in close-quarters combat and the art of discretion, acting as the last line of defense, unseen until the moment of the strike.</p><p></p><h2>Sorin, the Veteran</h2><p>With graying hair and a scar that cuts across his left eyebrow, Sorin is the most experienced of the group. He has seen it all, from ambushes in canyons to betrayals in port cities. His tactical wisdom and calm under pressure make him the unofficial leader of the guard, responsible for devising defensive strategies.</p><p></p><h2>Gunnar, the Bear</h2><p>A giant with a surprisingly kind heart, but with a terrifying fury when provoked. Gunnar wields a heavy two-handed axe that most men could barely lift. He is the group's brute force, tasked with intimidation and, when necessary, clearing a path through any obstacle, be it a barricaded door or a line of enemies.</p><p></p><h2>Elara, the Watcher</h2><p>Elara is the youngest, but her keen perception makes up for her lack of years. She has a natural talent for spotting lies and hidden intentions, making her primarily responsible for watching over the merchant during negotiations and social interactions. With her spear always at hand, she maintains a respectful distance, but her eyes never cease to analyze every face in the room.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "kZvPyD8X8K9cPBos": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.347",
+        "systemId": "daggerheart",
+        "systemVersion": "2.13.1",
+        "lastModifiedBy": null
+      },
+      "_key": "!journal.pages!9vEXHtNYzwwVwSZF.wSQpJxfbDcpEwNeA"
+    },
+    {
+      "sort": 100000,
+      "name": "GM Information",
+      "type": "text",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>GM Notes</h1><ul><li><p>It is strongly recommended that you read the entire adventure before running it.</p></li><li><p>This adventure is designed to have drastic consequences, capable of significantly altering the world and the player characters. For this reason, it is ideally suited to be run as a one-shot (a single-session adventure). However, with the proper adjustments, it can be adapted into an ongoing campaign by GMs who wish to explore its long-term ramifications.</p></li><li><p>The encounters and challenges in this adventure have been designed and balanced for a standard party of four adventurers. Feel free to adjust the difficulty of the encounters for larger or smaller parties by consulting the encounter balancing guidelines presented in the Core Rulebook.</p></li></ul><h1>Preparation</h1><p>At the beginning of the adventure, you should ask each player what their character's greatest desire is. You will need this information when the characters reach the mountain.</p><p></p><h1>Chapters</h1><h3>Act 1 – The Merchant’s Offer</h3><p>The wealthy merchant hires the party. They are summoned to a lavish mansion, each chosen for their unique talents. A generous reward in gold is offered in exchange for their help.</p><p></p><h3>Act 2 – Journey Through Peril</h3><p>The group sets out on the expedition, accompanied by the merchant and his personal guards. While the guards protect the merchant, the party must face the dangers of the road and locate the hidden entrance to the mountain. The journey includes crossing a dense forest and climbing a treacherous peak.</p><p></p><h3>Act 3 – The Depths of the Mountain</h3><p>The adventurers descend into the mountain’s depths, searching for the fabled Crystal Egg. The cave is vast, dangerous, and filled with deadly traps and creatures. Navigating this deadly labyrinth will be a true test of skill and resolve.</p><p></p><h3>Act 4 – The Guardian of the Egg</h3><p>The Crystal Egg is guarded by a fearsome creature that will not relinquish it without a brutal fight. The party must face this deadly guardian in a climactic battle.</p><p></p><h3>Act 5 – Betrayal in the Dark</h3><p>After the battle, the merchant demands the Crystal Egg—but is suddenly killed by his own captain, who reveals his treacherous intent. Weakened from the previous fight, the party must now survive a desperate confrontation against the captain and any remaining guards.</p><p></p><h1>My Games</h1><p>I ran this adventure twice, and the outcome was very unique each time.</p><p>The first time, the party eventually realized there was something very powerful inside the crystal egg, and that freeing the creature could have terrible consequences. Because of this, they decided not to break the egg. The party's wizard went to seek help on what to do with it, while the other two characters stayed behind to protect it. However, within a few weeks, the temptation became unbearable, and one of the characters decided to break the egg. He wished to become the most important member of his religious order, and he succeeded. Everyone in his order began to see him as the chosen one, the one who should lead them, following him with a blind devotion. He took on the highest position in his order and, within a few months, began to impose his religion. Those who accepted it went through a ritual and became blind devotees. Those who didn't were hunted as heretics. This ended up becoming the prologue for a new campaign.</p><p>The second time I played, two characters in the group decided that the merchant could break the egg to heal himself. However, a third character, who wished to die only of old age peacefully in his bed, broke the egg before the merchant could. I then described how he went through the decades unharmed by dangers and died very old in his bed, in peace.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "kZvPyD8X8K9cPBos": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "daggerheart",
+        "systemVersion": "2.13.1",
+        "lastModifiedBy": "YUtlcC1DVzkirPaJ",
+        "modifiedTime": 1767897239511
+      },
+      "_id": "ATms6RVagVgo6kWG",
+      "_key": "!journal.pages!9vEXHtNYzwwVwSZF.ATms6RVagVgo6kWG"
+    },
+    {
+      "sort": 100000,
+      "name": "Foundry VTT Tips",
+      "type": "text",
+      "system": {},
+      "title": {
+        "show": false,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<h1>Foundry VTT Tips</h1><p></p><h2>Automatic Token Rotation</h2><p>The tokens in this adventure don't work well with the Automatic Token Rotation feature. To disable it:</p><ol><li><p>Go to core settings</p></li><li><p>Uncheck Automatic Token Rotation</p></li></ol><p></p><h2>Scenes</h2><p>Import the scenes from the compendium into your world. You will now have several scenes ready to use for this adventure.</p><p>There will be some invisible actos in the scene. You just need to make them visible when you are ready.</p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "kZvPyD8X8K9cPBos": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.351",
+        "systemId": "daggerheart",
+        "systemVersion": "2.13.1",
+        "lastModifiedBy": "YUtlcC1DVzkirPaJ",
+        "modifiedTime": 1767895487114
+      },
+      "_id": "NZG9jx8xRJXY0hex",
+      "_key": "!journal.pages!9vEXHtNYzwwVwSZF.NZG9jx8xRJXY0hex"
+    },
+    {
+      "sort": 900000,
+      "name": "Feedback",
+      "type": "text",
+      "_id": "3sPzf2PRpLqdde8J",
+      "system": {},
+      "title": {
+        "show": true,
+        "level": 1
+      },
+      "image": {},
+      "text": {
+        "format": 1,
+        "content": "<p>We'd love to hear your thoughts on game balance, creature suggestions, how your adventure went, and anything else you want to share!</p><p>Link: <a href=\"https://github.com/brunocalado/i-wish-daggerheart-adventure/issues\">https://github.com/brunocalado/i-wish-daggerheart-adventure/issues</a></p>"
+      },
+      "video": {
+        "controls": true,
+        "volume": 0.5
+      },
+      "src": null,
+      "category": null,
+      "ownership": {
+        "default": -1,
+        "YUtlcC1DVzkirPaJ": 3
+      },
+      "flags": {},
+      "_stats": {
+        "compendiumSource": null,
+        "duplicateSource": null,
+        "exportSource": null,
+        "coreVersion": "13.347",
+        "systemId": "daggerheart",
+        "systemVersion": "1.0.1",
+        "createdTime": 1754912830071,
+        "modifiedTime": 1754912922120,
+        "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+      },
+      "_key": "!journal.pages!9vEXHtNYzwwVwSZF.3sPzf2PRpLqdde8J"
+    }
+  ],
+  "folder": null,
+  "categories": [],
+  "ownership": {
+    "default": 0,
+    "kZvPyD8X8K9cPBos": 3
+  },
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.347",
+    "systemId": "daggerheart",
+    "systemVersion": "2.13.1",
+    "createdTime": 1754784783415,
+    "modifiedTime": 1754784783415,
+    "lastModifiedBy": "kZvPyD8X8K9cPBos"
+  },
+  "_id": "9vEXHtNYzwwVwSZF",
+  "sort": 0,
+  "_key": "!journal!9vEXHtNYzwwVwSZF"
+}

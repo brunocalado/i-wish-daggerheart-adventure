@@ -1,0 +1,3576 @@
+{
+  "folder": null,
+  "name": "06 - Mountain Chamber",
+  "navigation": false,
+  "background": {
+    "src": "modules/i-wish-daggerheart-adventure/maps/Mountain-Chamber.jpg",
+    "anchorX": 0,
+    "anchorY": 0,
+    "offsetX": 0,
+    "offsetY": 0,
+    "fit": "fill",
+    "scaleX": 1,
+    "scaleY": 1,
+    "rotation": 0,
+    "tint": "#ffffff",
+    "alphaThreshold": 0
+  },
+  "foreground": null,
+  "foregroundElevation": null,
+  "thumb": "modules/i-wish-daggerheart-adventure/assets/scenes/Lm3G6VuaYwxlTUCF-thumb.webp",
+  "width": 4500,
+  "height": 4500,
+  "padding": 0,
+  "initial": {
+    "x": 2229,
+    "y": 1420,
+    "scale": 0.35
+  },
+  "backgroundColor": "#000000",
+  "grid": {
+    "type": 1,
+    "size": 150,
+    "style": "solidLines",
+    "thickness": 1,
+    "color": "#000000",
+    "alpha": 0,
+    "distance": 5,
+    "units": "ft"
+  },
+  "tokenVision": true,
+  "fog": {
+    "exploration": false,
+    "overlay": null,
+    "colors": {
+      "explored": null,
+      "unexplored": null
+    }
+  },
+  "environment": {
+    "darknessLevel": 0,
+    "darknessLock": false,
+    "globalLight": {
+      "enabled": true,
+      "alpha": 0.5,
+      "bright": false,
+      "color": null,
+      "coloration": 1,
+      "luminosity": 0,
+      "saturation": 0,
+      "contrast": 0,
+      "shadows": 0,
+      "darkness": {
+        "min": 0,
+        "max": 1
+      }
+    },
+    "cycle": true,
+    "base": {
+      "hue": 0,
+      "intensity": 0,
+      "luminosity": 0,
+      "saturation": 0,
+      "shadows": 0
+    },
+    "dark": {
+      "hue": 0.7138888888888889,
+      "intensity": 0,
+      "luminosity": -0.25,
+      "saturation": 0,
+      "shadows": 0
+    }
+  },
+  "drawings": [
+    {
+      "_id": "R76vxH4RwfnGmdCH",
+      "author": "YUtlcC1DVzkirPaJ",
+      "shape": {
+        "type": "r",
+        "width": 563,
+        "height": 431,
+        "radius": null,
+        "points": []
+      },
+      "x": 2466,
+      "y": 638,
+      "elevation": 0,
+      "sort": 0,
+      "rotation": 0,
+      "bezierFactor": 0.5,
+      "fillType": 0,
+      "fillColor": "#ffffff",
+      "fillAlpha": 0.5,
+      "strokeWidth": 8,
+      "strokeColor": "#ffffff",
+      "strokeAlpha": 1,
+      "texture": null,
+      "fontFamily": "Signika",
+      "fontSize": 48,
+      "textColor": "#ffffff",
+      "textAlpha": 1,
+      "hidden": true,
+      "locked": false,
+      "interface": false,
+      "flags": {},
+      "text": "group start here",
+      "_key": "!scenes.drawings!Lm3G6VuaYwxlTUCF.R76vxH4RwfnGmdCH"
+    }
+  ],
+  "tokens": [
+    {
+      "name": "Secret-Keeper",
+      "displayName": 30,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/i-wish-daggerheart-adventure/imgs/Keeper-of-Secrets-Token.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": "resources.hitPoints"
+      },
+      "bar2": {
+        "attribute": "resources.stress"
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {},
+      "actorId": "IFASOQw9BAkOrwi0",
+      "hidden": true,
+      "sort": 1,
+      "shape": 4,
+      "_id": "4jKCTV2j8SWtkVLK",
+      "delta": {
+        "_id": "BQSNOHNNi56ZcQh9",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!Lm3G6VuaYwxlTUCF.4jKCTV2j8SWtkVLK.BQSNOHNNi56ZcQh9"
+      },
+      "x": 2100,
+      "y": 1950,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.4jKCTV2j8SWtkVLK"
+    },
+    {
+      "name": "Demonic Hound Pack (1)",
+      "displayName": 30,
+      "actorLink": false,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "modules/i-wish-daggerheart-adventure/imgs/Demonic-Hound-Token.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": "resources.hitPoints"
+      },
+      "bar2": {
+        "attribute": "resources.stress"
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {},
+      "actorId": "iQyN9GND4a2YYTix",
+      "hidden": true,
+      "sort": 2,
+      "shape": 4,
+      "_id": "27pyJwgQ7FWyaGHn",
+      "delta": {
+        "_id": "DtlzrkE7S4hD5Fjx",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!Lm3G6VuaYwxlTUCF.27pyJwgQ7FWyaGHn.DtlzrkE7S4hD5Fjx"
+      },
+      "x": 1650,
+      "y": 1050,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.27pyJwgQ7FWyaGHn"
+    },
+    {
+      "name": "Demonic Hound Pack (2)",
+      "displayName": 30,
+      "actorLink": false,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "modules/i-wish-daggerheart-adventure/imgs/Demonic-Hound-Token.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": "resources.hitPoints"
+      },
+      "bar2": {
+        "attribute": "resources.stress"
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {},
+      "actorId": "iQyN9GND4a2YYTix",
+      "hidden": true,
+      "sort": 3,
+      "shape": 4,
+      "_id": "rEhgzsh9PsJRsD2Z",
+      "delta": {
+        "_id": "2ABomC3oLtQCJ7wd",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!Lm3G6VuaYwxlTUCF.rEhgzsh9PsJRsD2Z.2ABomC3oLtQCJ7wd"
+      },
+      "x": 2100,
+      "y": 1350,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.rEhgzsh9PsJRsD2Z"
+    },
+    {
+      "name": "Demonic Hound Pack (3)",
+      "displayName": 30,
+      "actorLink": false,
+      "width": 2,
+      "height": 2,
+      "texture": {
+        "src": "modules/i-wish-daggerheart-adventure/imgs/Demonic-Hound-Token.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": "resources.hitPoints"
+      },
+      "bar2": {
+        "attribute": "resources.stress"
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {},
+      "actorId": "iQyN9GND4a2YYTix",
+      "hidden": true,
+      "sort": 4,
+      "shape": 4,
+      "_id": "Ab27Xl7KHCKtLdVH",
+      "delta": {
+        "_id": "WawPrGPyiGFlUkRO",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!Lm3G6VuaYwxlTUCF.Ab27Xl7KHCKtLdVH.WawPrGPyiGFlUkRO"
+      },
+      "x": 2550,
+      "y": 1500,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.Ab27Xl7KHCKtLdVH"
+    },
+    {
+      "name": "Captain Varek",
+      "displayName": 30,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/i-wish-daggerheart-adventure/imgs/Captain-Varek-Thorne-Token.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": "resources.hitPoints"
+      },
+      "bar2": {
+        "attribute": "resources.stress"
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {},
+      "actorId": "GT77tUYThZVv9ZKH",
+      "hidden": false,
+      "sort": 5,
+      "shape": 4,
+      "_id": "3LlG8WAoU73LU1sx",
+      "delta": {
+        "_id": "Jaa2ABXj7eKbQ7pp",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!Lm3G6VuaYwxlTUCF.3LlG8WAoU73LU1sx.Jaa2ABXj7eKbQ7pp"
+      },
+      "x": 2850,
+      "y": 150,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.3LlG8WAoU73LU1sx"
+    },
+    {
+      "name": "Balthor",
+      "displayName": 30,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/i-wish-daggerheart-adventure/imgs/Balthor-Duskvale-Token.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": "resources.hitPoints"
+      },
+      "bar2": {
+        "attribute": "resources.stress"
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {},
+      "actorId": "xvn1B3SOZWipkvlz",
+      "hidden": false,
+      "sort": 6,
+      "shape": 4,
+      "_id": "WWlFm9zzkSnZyEl7",
+      "delta": {
+        "_id": "DV0ABMjiYdVQLenX",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!Lm3G6VuaYwxlTUCF.WWlFm9zzkSnZyEl7.DV0ABMjiYdVQLenX"
+      },
+      "x": 2850,
+      "y": 0,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.WWlFm9zzkSnZyEl7"
+    },
+    {
+      "name": "Crystal Egg",
+      "displayName": 30,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/i-wish-daggerheart-adventure/imgs/Egg-of-the-Fallen-God.webm",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": "resources.hitPoints"
+      },
+      "bar2": {
+        "attribute": "resources.stress"
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 60,
+        "color": "#dce2de",
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": "starlight",
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {},
+      "actorId": "4TKDXYy68pPMtPkq",
+      "hidden": true,
+      "sort": 7,
+      "shape": 4,
+      "_id": "9HnGxXQwd72pGhsu",
+      "delta": {
+        "_id": "AXjHcmvYZP4nGgKL",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!Lm3G6VuaYwxlTUCF.9HnGxXQwd72pGhsu.AXjHcmvYZP4nGgKL"
+      },
+      "x": 2100,
+      "y": 2250,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.9HnGxXQwd72pGhsu"
+    },
+    {
+      "name": "Archer Guard",
+      "displayName": 30,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/i-wish-daggerheart-adventure/imgs/Archer-Guard.Token.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": "resources.hitPoints"
+      },
+      "bar2": {
+        "attribute": "resources.stress"
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {},
+      "actorId": "GGp69Wkdl151RPAu",
+      "hidden": false,
+      "sort": 8,
+      "shape": 4,
+      "_id": "fEjo0ZQ8jloqwebk",
+      "delta": {
+        "_id": "QArEI3XxFS9S7Oau",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!Lm3G6VuaYwxlTUCF.fEjo0ZQ8jloqwebk.QArEI3XxFS9S7Oau"
+      },
+      "x": 3000,
+      "y": 0,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.fEjo0ZQ8jloqwebk"
+    },
+    {
+      "name": "Archer Guard",
+      "displayName": 30,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/i-wish-daggerheart-adventure/imgs/Archer-Guard.Token.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": "resources.hitPoints"
+      },
+      "bar2": {
+        "attribute": "resources.stress"
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {},
+      "actorId": "GGp69Wkdl151RPAu",
+      "hidden": false,
+      "sort": 9,
+      "shape": 4,
+      "_id": "l0VC3IKDrBUwpt7b",
+      "delta": {
+        "_id": "aR1Vfq7YIYgN06BJ",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!Lm3G6VuaYwxlTUCF.l0VC3IKDrBUwpt7b.aR1Vfq7YIYgN06BJ"
+      },
+      "x": 2700,
+      "y": 0,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.l0VC3IKDrBUwpt7b"
+    },
+    {
+      "name": "Bladed Guard",
+      "displayName": 30,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/i-wish-daggerheart-adventure/imgs/Bladed-Guard.Token.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": "resources.hitPoints"
+      },
+      "bar2": {
+        "attribute": "resources.stress"
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {},
+      "actorId": "tZwu0fw2WMTLApo7",
+      "hidden": false,
+      "sort": 10,
+      "shape": 4,
+      "_id": "Ajq7X5S7GEKNH6w8",
+      "delta": {
+        "_id": "n2B92Ry7nImP2gvg",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!Lm3G6VuaYwxlTUCF.Ajq7X5S7GEKNH6w8.n2B92Ry7nImP2gvg"
+      },
+      "x": 2700,
+      "y": 150,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.Ajq7X5S7GEKNH6w8"
+    },
+    {
+      "name": "Bladed Guard",
+      "displayName": 30,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/i-wish-daggerheart-adventure/imgs/Bladed-Guard.Token.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": "resources.hitPoints"
+      },
+      "bar2": {
+        "attribute": "resources.stress"
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {},
+      "actorId": "tZwu0fw2WMTLApo7",
+      "hidden": false,
+      "sort": 11,
+      "shape": 4,
+      "_id": "qX7qpocO75RrjqxE",
+      "delta": {
+        "_id": "NBMGxcDTGyIm6H7x",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!Lm3G6VuaYwxlTUCF.qX7qpocO75RrjqxE.NBMGxcDTGyIm6H7x"
+      },
+      "x": 3000,
+      "y": 150,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.qX7qpocO75RrjqxE"
+    },
+    {
+      "name": "Archer Guard",
+      "displayName": 30,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/i-wish-daggerheart-adventure/imgs/Archer-Guard.Token.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": "resources.hitPoints"
+      },
+      "bar2": {
+        "attribute": "resources.stress"
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {},
+      "actorId": "GGp69Wkdl151RPAu",
+      "hidden": false,
+      "sort": 12,
+      "shape": 4,
+      "_id": "HSY09SbAJDuev2QR",
+      "delta": {
+        "_id": "gladzMyL3DsemZfd",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!Lm3G6VuaYwxlTUCF.HSY09SbAJDuev2QR.gladzMyL3DsemZfd"
+      },
+      "x": 2700,
+      "y": 300,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.HSY09SbAJDuev2QR"
+    },
+    {
+      "name": "Bladed Guard",
+      "displayName": 30,
+      "actorLink": false,
+      "width": 1,
+      "height": 1,
+      "texture": {
+        "src": "modules/i-wish-daggerheart-adventure/imgs/Bladed-Guard.Token.webp",
+        "anchorX": 0.5,
+        "anchorY": 0.5,
+        "offsetX": 0,
+        "offsetY": 0,
+        "fit": "contain",
+        "scaleX": 1,
+        "scaleY": 1,
+        "rotation": 0,
+        "tint": "#ffffff",
+        "alphaThreshold": 0.75
+      },
+      "lockRotation": false,
+      "rotation": 0,
+      "alpha": 1,
+      "disposition": -1,
+      "displayBars": 20,
+      "bar1": {
+        "attribute": "resources.hitPoints"
+      },
+      "bar2": {
+        "attribute": "resources.stress"
+      },
+      "light": {
+        "negative": false,
+        "priority": 0,
+        "alpha": 0.5,
+        "angle": 360,
+        "bright": 0,
+        "color": null,
+        "coloration": 1,
+        "dim": 0,
+        "attenuation": 0.5,
+        "luminosity": 0.5,
+        "saturation": 0,
+        "contrast": 0,
+        "shadows": 0,
+        "animation": {
+          "type": null,
+          "speed": 5,
+          "intensity": 5,
+          "reverse": false
+        },
+        "darkness": {
+          "min": 0,
+          "max": 1
+        }
+      },
+      "sight": {
+        "enabled": false,
+        "range": 0,
+        "angle": 360,
+        "visionMode": "basic",
+        "color": null,
+        "attenuation": 0.1,
+        "brightness": 0,
+        "saturation": 0,
+        "contrast": 0
+      },
+      "detectionModes": [],
+      "occludable": {
+        "radius": 0
+      },
+      "ring": {
+        "enabled": false,
+        "colors": {
+          "ring": null,
+          "background": null
+        },
+        "effects": 0,
+        "subject": {
+          "scale": 1,
+          "texture": null
+        }
+      },
+      "turnMarker": {
+        "mode": 1,
+        "animation": null,
+        "src": null,
+        "disposition": false
+      },
+      "movementAction": null,
+      "flags": {},
+      "actorId": "tZwu0fw2WMTLApo7",
+      "hidden": false,
+      "sort": 13,
+      "shape": 4,
+      "_id": "WRA30mx09gxArdRZ",
+      "delta": {
+        "_id": "TuJ764FDVAHPSpIJ",
+        "system": {},
+        "items": [],
+        "effects": [],
+        "flags": {},
+        "name": null,
+        "type": null,
+        "img": null,
+        "ownership": null,
+        "_key": "!scenes.tokens.delta!Lm3G6VuaYwxlTUCF.WRA30mx09gxArdRZ.TuJ764FDVAHPSpIJ"
+      },
+      "x": 3000,
+      "y": 300,
+      "elevation": 0,
+      "locked": false,
+      "_movementHistory": [],
+      "_regions": [],
+      "_key": "!scenes.tokens!Lm3G6VuaYwxlTUCF.WRA30mx09gxArdRZ"
+    }
+  ],
+  "lights": [],
+  "notes": [],
+  "sounds": [],
+  "regions": [],
+  "templates": [],
+  "tiles": [],
+  "walls": [
+    {
+      "c": [
+        574,
+        2086,
+        494,
+        2168
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "jNbzIg2dbG4nuFoa",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.jNbzIg2dbG4nuFoa"
+    },
+    {
+      "c": [
+        494,
+        2168,
+        574,
+        2249
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "it4Re9Ey659rJRUJ",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.it4Re9Ey659rJRUJ"
+    },
+    {
+      "c": [
+        574,
+        2820,
+        657,
+        2903
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "ZXATG8i7Z8Dpo9rT",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.ZXATG8i7Z8Dpo9rT"
+    },
+    {
+      "c": [
+        574,
+        2249,
+        574,
+        2820
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "0Tuq8AxAcfa54rIJ",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.0Tuq8AxAcfa54rIJ"
+    },
+    {
+      "c": [
+        574,
+        2004,
+        574,
+        2086
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "Lw8QXeCdATZGH1EG",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.Lw8QXeCdATZGH1EG"
+    },
+    {
+      "c": [
+        657,
+        1922,
+        574,
+        2004
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "DJiiH9ho93fAurVM",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.DJiiH9ho93fAurVM"
+    },
+    {
+      "c": [
+        657,
+        2984,
+        1106,
+        3434
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "3unCtQFbYEInAcSs",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.3unCtQFbYEInAcSs"
+    },
+    {
+      "c": [
+        657,
+        2903,
+        657,
+        2984
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "m66AGTxaiFFv18I6",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.m66AGTxaiFFv18I6"
+    },
+    {
+      "c": [
+        657,
+        1841,
+        657,
+        1922
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "0j1PWLsHjCdGheQi",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.0j1PWLsHjCdGheQi"
+    },
+    {
+      "c": [
+        738,
+        1758,
+        657,
+        1841
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "dKFtKVz5TcrhJQf4",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.dKFtKVz5TcrhJQf4"
+    },
+    {
+      "c": [
+        738,
+        1678,
+        738,
+        1758
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "lOgXnLrQMU8Wc6cD",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.lOgXnLrQMU8Wc6cD"
+    },
+    {
+      "c": [
+        1106,
+        1308,
+        738,
+        1678
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "SRjZ6AfsqYAro9l4",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.SRjZ6AfsqYAro9l4"
+    },
+    {
+      "c": [
+        1106,
+        3434,
+        1432,
+        3434
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "9Ux8ZhsvyCZu1Y46",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.9Ux8ZhsvyCZu1Y46"
+    },
+    {
+      "c": [
+        1188,
+        1308,
+        1106,
+        1308
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "Ir8a5dQzl6K0coZL",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.Ir8a5dQzl6K0coZL"
+    },
+    {
+      "c": [
+        1228,
+        1268,
+        1188,
+        1308
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "7gr7SCmXn1IRYoRc",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.7gr7SCmXn1IRYoRc"
+    },
+    {
+      "c": [
+        1228,
+        1187,
+        1228,
+        1268
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "cjHA3I8IFmwOSryM",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.cjHA3I8IFmwOSryM"
+    },
+    {
+      "c": [
+        1432,
+        983,
+        1228,
+        1187
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "5jczWFz6100AUMWS",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.5jczWFz6100AUMWS"
+    },
+    {
+      "c": [
+        1432,
+        3434,
+        1515,
+        3515
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "CGx3ehNitAshHX9c",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.CGx3ehNitAshHX9c"
+    },
+    {
+      "c": [
+        1515,
+        983,
+        1432,
+        983
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "nsWZRoTDvhCVNlEy",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.nsWZRoTDvhCVNlEy"
+    },
+    {
+      "c": [
+        1515,
+        3515,
+        1596,
+        3515
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "3vTGUOcUT6ZzwGdK",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.3vTGUOcUT6ZzwGdK"
+    },
+    {
+      "c": [
+        1842,
+        656,
+        1515,
+        983
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "1lekUH57e5NUGs2v",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.1lekUH57e5NUGs2v"
+    },
+    {
+      "c": [
+        1596,
+        3515,
+        1678,
+        3598
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "7VqWOPNCZTaJRQHm",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.7VqWOPNCZTaJRQHm"
+    },
+    {
+      "c": [
+        1678,
+        3598,
+        1842,
+        3598
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "EptH2dFh8O25idBw",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.EptH2dFh8O25idBw"
+    },
+    {
+      "c": [
+        1842,
+        3598,
+        2006,
+        3761
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "KE949syekAUhHgtv",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.KE949syekAUhHgtv"
+    },
+    {
+      "c": [
+        1923,
+        656,
+        1842,
+        656
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "In98Rx2UqFa0QGlC",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.In98Rx2UqFa0QGlC"
+    },
+    {
+      "c": [
+        2006,
+        574,
+        1923,
+        656
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "AM6ytcEO1WhD3KhW",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.AM6ytcEO1WhD3KhW"
+    },
+    {
+      "c": [
+        2006,
+        3761,
+        2169,
+        3761
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "fbsRDkDSzLl3i30p",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.fbsRDkDSzLl3i30p"
+    },
+    {
+      "c": [
+        2086,
+        574,
+        2006,
+        574
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "BsjqXwAQm5sJtRIQ",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.BsjqXwAQm5sJtRIQ"
+    },
+    {
+      "c": [
+        2169,
+        492,
+        2086,
+        574
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "MfCTNl1SBzexGlDa",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.MfCTNl1SBzexGlDa"
+    },
+    {
+      "c": [
+        2169,
+        3761,
+        2250,
+        3842
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "SzdnfzX07FvqVe5f",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.SzdnfzX07FvqVe5f"
+    },
+    {
+      "c": [
+        2250,
+        492,
+        2169,
+        492
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "fgdYTlaxwybmwmIm",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.fgdYTlaxwybmwmIm"
+    },
+    {
+      "c": [
+        2250,
+        3842,
+        2414,
+        3842
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "VHqGINutBFQYjIh3",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.VHqGINutBFQYjIh3"
+    },
+    {
+      "c": [
+        2331,
+        410,
+        2250,
+        492
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "a5DnX2ZbMdtxdy8P",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.a5DnX2ZbMdtxdy8P"
+    },
+    {
+      "c": [
+        2414,
+        410,
+        2331,
+        410
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "XG1kMoTQlXOLIz8T",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.XG1kMoTQlXOLIz8T"
+    },
+    {
+      "c": [
+        2414,
+        3842,
+        2494,
+        3924
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "F9YxB6x3eGSKErR3",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.F9YxB6x3eGSKErR3"
+    },
+    {
+      "c": [
+        2536,
+        287,
+        2414,
+        410
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "lLmZsElMvcUHlU7K",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.lLmZsElMvcUHlU7K"
+    },
+    {
+      "c": [
+        2454,
+        -40,
+        2536,
+        42
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "ETvje54wUO3J682f",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.ETvje54wUO3J682f"
+    },
+    {
+      "c": [
+        2454,
+        -204,
+        2454,
+        -40
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "2yyWKB1mEKT27ziI",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.2yyWKB1mEKT27ziI"
+    },
+    {
+      "c": [
+        2494,
+        3924,
+        2577,
+        3842
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "r112wWKua0t5tUzn",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.r112wWKua0t5tUzn"
+    },
+    {
+      "c": [
+        2536,
+        42,
+        2536,
+        287
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "GAewNiWlVwD72HwO",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.GAewNiWlVwD72HwO"
+    },
+    {
+      "c": [
+        2577,
+        3842,
+        2658,
+        3842
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "fiu3CYLL2p5sNpR4",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.fiu3CYLL2p5sNpR4"
+    },
+    {
+      "c": [
+        2658,
+        3842,
+        2740,
+        3761
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "6AT6j2ySDYLYg6Ht",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.6AT6j2ySDYLYg6Ht"
+    },
+    {
+      "c": [
+        2740,
+        3761,
+        2822,
+        3761
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "1rJ0E0mFlKrxIzjq",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.1rJ0E0mFlKrxIzjq"
+    },
+    {
+      "c": [
+        2822,
+        3761,
+        3272,
+        3311
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "RYy2GbxEe17qV9kb",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.RYy2GbxEe17qV9kb"
+    },
+    {
+      "c": [
+        3190,
+        1268,
+        3027,
+        1104
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "vVUE6D0dz7KYGktF",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.vVUE6D0dz7KYGktF"
+    },
+    {
+      "c": [
+        3027,
+        1104,
+        3148,
+        983
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "ykov0LMIapt2pydO",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.ykov0LMIapt2pydO"
+    },
+    {
+      "c": [
+        3148,
+        983,
+        3231,
+        983
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "LF9xNCNABwDOLe3J",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.LF9xNCNABwDOLe3J"
+    },
+    {
+      "c": [
+        3312,
+        1472,
+        3190,
+        1350
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "fc5TgnqBGg8dPssP",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.fc5TgnqBGg8dPssP"
+    },
+    {
+      "c": [
+        3190,
+        1350,
+        3190,
+        1268
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "o3VzgI6YEVjvDV5m",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.o3VzgI6YEVjvDV5m"
+    },
+    {
+      "c": [
+        3231,
+        983,
+        3272,
+        941
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "o2xku0s0pZUvt6cd",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.o2xku0s0pZUvt6cd"
+    },
+    {
+      "c": [
+        3272,
+        3311,
+        3272,
+        2903
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "G36y9FuVWS48ZZFE",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.G36y9FuVWS48ZZFE"
+    },
+    {
+      "c": [
+        3272,
+        2903,
+        3354,
+        2820
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "gcV9iTzcyFLBY0di",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.gcV9iTzcyFLBY0di"
+    },
+    {
+      "c": [
+        3272,
+        941,
+        3272,
+        860
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "BXeRAJFDxM9NOMuF",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.BXeRAJFDxM9NOMuF"
+    },
+    {
+      "c": [
+        3272,
+        860,
+        3354,
+        778
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "hlQdXEQzl86eNqJ0",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.hlQdXEQzl86eNqJ0"
+    },
+    {
+      "c": [
+        3394,
+        1472,
+        3312,
+        1472
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "63xmMvBOOqtbSQNt",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.63xmMvBOOqtbSQNt"
+    },
+    {
+      "c": [
+        3354,
+        2820,
+        3354,
+        2576
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "eM3YM3DPDo1fya9W",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.eM3YM3DPDo1fya9W"
+    },
+    {
+      "c": [
+        3354,
+        2576,
+        3435,
+        2494
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "7kFwt6Tg0UghJzWb",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.7kFwt6Tg0UghJzWb"
+    },
+    {
+      "c": [
+        3354,
+        778,
+        3354,
+        533
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "FY208k5DUAD610Rx",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.FY208k5DUAD610Rx"
+    },
+    {
+      "c": [
+        3354,
+        533,
+        3435,
+        450
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "7PAECskaEmtxP9yt",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.7PAECskaEmtxP9yt"
+    },
+    {
+      "c": [
+        3435,
+        370,
+        3354,
+        287
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "3CRms5UMlfeufU28",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.3CRms5UMlfeufU28"
+    },
+    {
+      "c": [
+        3354,
+        287,
+        3354,
+        206
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "nNXH7BWaykEKVtUi",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.nNXH7BWaykEKVtUi"
+    },
+    {
+      "c": [
+        3354,
+        206,
+        3435,
+        124
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "VXU3X3xSKE9klmnu",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.VXU3X3xSKE9klmnu"
+    },
+    {
+      "c": [
+        3435,
+        42,
+        3354,
+        -40
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "u07tPp88qr7LR8D7",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.u07tPp88qr7LR8D7"
+    },
+    {
+      "c": [
+        3354,
+        -40,
+        3354,
+        -204
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "YTo2c6X94aQZnfQU",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.YTo2c6X94aQZnfQU"
+    },
+    {
+      "c": [
+        3558,
+        1636,
+        3394,
+        1472
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "nYOSROJ2K18t50Q7",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.nYOSROJ2K18t50Q7"
+    },
+    {
+      "c": [
+        3435,
+        2494,
+        3435,
+        2412
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "tG0UVU1c2TM2gfQ2",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.tG0UVU1c2TM2gfQ2"
+    },
+    {
+      "c": [
+        3435,
+        2412,
+        3516,
+        2330
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "7fzZ4n3y8EKInqkW",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.7fzZ4n3y8EKInqkW"
+    },
+    {
+      "c": [
+        3435,
+        450,
+        3435,
+        370
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "4OfIBSx58ux9pPjl",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.4OfIBSx58ux9pPjl"
+    },
+    {
+      "c": [
+        3435,
+        124,
+        3435,
+        42
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "trXukKzXO0hbNlQ2",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.trXukKzXO0hbNlQ2"
+    },
+    {
+      "c": [
+        3516,
+        2330,
+        3516,
+        2249
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "RAOapgkwaqo6QCaa",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.RAOapgkwaqo6QCaa"
+    },
+    {
+      "c": [
+        3516,
+        2249,
+        3598,
+        2168
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "31OZJkmRgu4eMkwy",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.31OZJkmRgu4eMkwy"
+    },
+    {
+      "c": [
+        3598,
+        2168,
+        3516,
+        2086
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "q9lJPbf2ybjcys4u",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.q9lJPbf2ybjcys4u"
+    },
+    {
+      "c": [
+        3516,
+        2086,
+        3516,
+        2004
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "8WUxCX25exluyIBc",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.8WUxCX25exluyIBc"
+    },
+    {
+      "c": [
+        3516,
+        2004,
+        3680,
+        1841
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "RRkBxKx4RfDe2ptx",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.RRkBxKx4RfDe2ptx"
+    },
+    {
+      "c": [
+        3639,
+        1636,
+        3558,
+        1636
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "faBAZ03IjsPQF8tb",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.faBAZ03IjsPQF8tb"
+    },
+    {
+      "c": [
+        3680,
+        1678,
+        3639,
+        1636
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "ZNZU8s5WN2PxOLGX",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.ZNZU8s5WN2PxOLGX"
+    },
+    {
+      "c": [
+        3680,
+        1841,
+        3680,
+        1678
+      ],
+      "move": 20,
+      "sound": 20,
+      "door": 0,
+      "sight": 20,
+      "light": 20,
+      "_id": "nAbTzDp6C5zwOa9Q",
+      "dir": 0,
+      "ds": 0,
+      "threshold": {
+        "light": null,
+        "sight": null,
+        "sound": null,
+        "attenuation": false
+      },
+      "animation": null,
+      "flags": {},
+      "_key": "!scenes.walls!Lm3G6VuaYwxlTUCF.nAbTzDp6C5zwOa9Q"
+    }
+  ],
+  "playlist": null,
+  "playlistSound": null,
+  "journal": null,
+  "journalEntryPage": null,
+  "weather": "",
+  "flags": {},
+  "_stats": {
+    "compendiumSource": "Compendium.i-wish-daggerheart-adventure.i-wish-scenes.Scene.Lm3G6VuaYwxlTUCF",
+    "duplicateSource": "Scene.X3yH534P4uxhLfSa",
+    "exportSource": null,
+    "coreVersion": "13.348",
+    "systemId": "daggerheart",
+    "systemVersion": "1.0.0",
+    "createdTime": 1754831872411,
+    "modifiedTime": 1756413732302,
+    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+  },
+  "_id": "Lm3G6VuaYwxlTUCF",
+  "navName": "Mountain Chamber",
+  "ownership": {
+    "default": 0
+  },
+  "active": false,
+  "navOrder": 0,
+  "sort": 0,
+  "_key": "!scenes!Lm3G6VuaYwxlTUCF",
+  "levels": []
+}

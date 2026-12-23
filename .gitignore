@@ -1,2 +1,7 @@
 i-wish-daggerheart-adventure.lock
 plans/
+
+# Compendium packs are built from packs/_source by `npm run pack`
+packs/*
+!packs/_source/
+node_modules/

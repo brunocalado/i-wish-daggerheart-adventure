@@ -1,3 +1,6 @@
+# Unreleased
+- [Changed] The module is now installed and updated from GitHub releases.
+
 # 1.0.3
 - Glass Snake is now far more powerful
 

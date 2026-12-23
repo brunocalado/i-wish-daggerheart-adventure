@@ -1,0 +1,23 @@
+{
+  "type": "Actor",
+  "folder": null,
+  "name": "Act 5 – Betrayal in the Dark",
+  "color": null,
+  "sorting": "a",
+  "_id": "xwaa1ybFO2EmHXs5",
+  "description": "",
+  "sort": 0,
+  "flags": {},
+  "_stats": {
+    "compendiumSource": null,
+    "duplicateSource": null,
+    "exportSource": null,
+    "coreVersion": "13.351",
+    "systemId": "daggerheart",
+    "systemVersion": "1.0.0",
+    "createdTime": 1754832535477,
+    "modifiedTime": 1767898167677,
+    "lastModifiedBy": "YUtlcC1DVzkirPaJ"
+  },
+  "_key": "!folders!xwaa1ybFO2EmHXs5"
+}
