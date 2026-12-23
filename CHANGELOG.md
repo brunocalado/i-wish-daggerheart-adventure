@@ -8,6 +8,7 @@
 - [Fixed] Captain Varek's Multi Strike costs a Stress, and his Adrenaline Burst can be used once per scene.
 - [Fixed] The Elite Glass Snake deals direct damage, as its Bone Breaker feature says.
 - [Fixed] Text errors in the statblocks.
+- [Added] Roll buttons and loot table links in the journal.
 
 # 1.0.3
 - Glass Snake is now far more powerful
