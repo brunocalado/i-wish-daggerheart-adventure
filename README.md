@@ -1,9 +1,9 @@
 # I Wish (Daggerheart Adventure)
-A wealthy merchant has been cursed and is doomed to die within a few weeks. The only hope of breaking the curse lies in a legendary artifact said to rest deep within a mountain. With time running out, the merchant is organizing one final expedition to retrieve the item—or die trying. He has summoned a group of remarkable individuals to undertake this perilous mission.
+A wealthy merchant has been cursed and is doomed to die within a few weeks. The only hope of breaking the curse lies in a legendary artifact said to rest deep within a mountain. With time running out, the merchant is organizing one final expedition to retrieve the item, or die trying. He has summoned a group of remarkable individuals to undertake this perilous mission.
 
-This module includes maps and npcs with art.
+This module includes the maps, the journal with the five acts, and the NPCs and adversaries with art, statblocks and tokens.
 <p align="center">
-  <img width="800" src="docs/preview.webp">
+  <img width="800" src="docs/preview.webp" alt="Cover art of the I Wish adventure">
 </p>
 
 
@@ -13,17 +13,27 @@ This module includes maps and npcs with art.
 - This adventure is designed to have drastic consequences, capable of significantly altering the world and the player characters. For this reason, it is ideally suited to be run as a one-shot (a single-session adventure). However, with the proper adjustments, it can be adapted into an ongoing campaign by GMs who wish to explore its long-term ramifications.
 - The encounters and challenges in this adventure have been designed and balanced for a standard party of four adventurers. Feel free to adjust the difficulty of the encounters for larger or smaller parties by consulting the encounter balancing guidelines presented in the Core Rulebook.
 
-# Instalation
+# Installation
 
-## Search Foundry VTT Modules
-1. Search for **I Wish (Daggerheart Adventure)**
+The adventure needs Foundry VTT 14 and Daggerheart 2.14.1. It is not in the Foundry VTT module browser, so install it with the manifest link:
 
-## Instalação Manual
-1. Go to **Modules** and use the link: 
-https://raw.githubusercontent.com/brunocalado/i-wish-daggerheart-adventure/main/module.json
+1. In the Foundry setup screen, open **Add-on Modules** and click **Install Module**.
+2. Paste this link in **Manifest URL** and click **Install**:
 
-# How To 
-Read the compendiums inside de module.
+```
+https://github.com/brunocalado/i-wish-daggerheart-adventure/releases/latest/download/module.json
+```
+
+# How to use it
+
+1. Enable the module in your Daggerheart world.
+2. In the Compendium tab, open the **I Wish (Adventure)** folder, then **Adventure (I Wish)**.
+3. Open the adventure and import it. The scenes, actors and journal go to your world, and the tokens in the scenes are already linked to their actors.
+4. Open the **I Wish** journal. **GM Information** is the page to read first, and **Player Information** is what you show the players.
+
+The other compendiums in the folder hold the same content, for when you want a single scene or actor.
+
+If you already played with an older version, the actors and scenes in your world stay as they were. Import the adventure again to update them. This replaces the ones you imported with the same ID, including any change you made to them.
 
 # Changelog
 You can read changes at [CHANGELOG](CHANGELOG.md)
@@ -45,7 +55,6 @@ The NPC images are done using AI. So, they are under https://creativecommons.org
 | :--- | :--- |
 | 💀 [**Adversary Manager**](https://github.com/brunocalado/daggerheart-advmanager) | Scale adversaries instantly and build balanced encounters. |
 | 🖼️ [**Art Mapper**](https://github.com/brunocalado/dh-assets) | Automatically assigns artwork to system compendiums, actors, tokens, and custom module content — keeping your visuals organized and up to date. |
-| 🐉 [**Colossus**](https://github.com/brunocalado/dh-colossus) | Manage massive multi-part boss encounters with independent HP per part and a single shared stress pool. |
 | 💥 [**Critical**](https://github.com/brunocalado/daggerheart-critical) | Animated criticals. |
 | 💠 [**Custom Stat Tracker**](https://github.com/brunocalado/dh-new-stat-tracker) | Add custom trackers to actors. |
 | ☠️ [**Death Moves**](https://github.com/brunocalado/daggerheart-death-moves) | Enhances the Death Move moment with a dramatic interface and full automation. |
