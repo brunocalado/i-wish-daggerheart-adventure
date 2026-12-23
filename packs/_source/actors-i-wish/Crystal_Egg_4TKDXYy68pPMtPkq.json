@@ -5,24 +5,7 @@
   "_id": "4TKDXYy68pPMtPkq",
   "img": "modules/i-wish-daggerheart-adventure/imgs/Egg-of-the-Fallen-God.webp",
   "system": {
-    "description": "<p>@UUID[Compendium.i-wish-daggerheart-adventure.i-wish.JournalEntry.9vEXHtNYzwwVwSZF.JournalEntryPage.brwh3yZLZXCCb1hz]{Crystal Egg}</p>",
-    "resistance": {
-      "physical": {
-        "resistance": false,
-        "immunity": false,
-        "reduction": 0
-      },
-      "magical": {
-        "resistance": false,
-        "immunity": false,
-        "reduction": 0
-      }
-    },
-    "tier": 1,
-    "type": "standard",
-    "notes": "<p></p><p>@UUID[Compendium.i-wish-daggerheart-adventure.i-wish.JournalEntry.9vEXHtNYzwwVwSZF.JournalEntryPage.brwh3yZLZXCCb1hz]{Crystal Egg}</p>",
     "difficulty": 9,
-    "hordeHp": 1,
     "damageThresholds": {
       "major": 7,
       "severe": 13
@@ -39,6 +22,24 @@
         "isReversed": true
       }
     },
+    "resistance": {
+      "physical": {
+        "resistance": false,
+        "immunity": false,
+        "reduction": 0
+      },
+      "magical": {
+        "resistance": false,
+        "immunity": false,
+        "reduction": 0
+      }
+    },
+    "type": "standard",
+    "notes": "<p></p><p>@UUID[Compendium.i-wish-daggerheart-adventure.i-wish.JournalEntry.9vEXHtNYzwwVwSZF.JournalEntryPage.brwh3yZLZXCCb1hz]{Crystal Egg}</p>",
+    "experiences": {},
+    "tier": 1,
+    "description": "<p>@UUID[Compendium.i-wish-daggerheart-adventure.i-wish.JournalEntry.9vEXHtNYzwwVwSZF.JournalEntryPage.brwh3yZLZXCCb1hz]{Crystal Egg}</p>",
+    "motivesAndTactics": "",
     "attack": {
       "name": "Attack",
       "img": "icons/skills/melee/blood-slash-foam-red.webp",
@@ -67,38 +68,39 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "type": [
-              "physical"
-            ],
-            "value": {
-              "multiplier": "flat",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "applyTo": "hitPoints",
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+        "main": {
+          "type": [
+            "physical"
+          ],
+          "value": {
+            "multiplier": "flat",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "applyTo": "hitPoints",
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "fullRestore": false,
+          "itemId": null
+        },
+        "resources": {}
       },
       "description": "",
       "actionType": "action",
@@ -118,55 +120,21 @@
       "baseAction": false,
       "originItem": {
         "type": "itemCollection"
-      }
-    },
-    "experiences": {},
-    "bonuses": {
-      "roll": {
-        "attack": {
-          "bonus": 0,
-          "dice": []
-        },
-        "action": {
-          "bonus": 0,
-          "dice": []
-        },
-        "reaction": {
-          "bonus": 0,
-          "dice": []
-        }
       },
-      "damage": {
-        "physical": {
-          "bonus": 0,
-          "dice": []
-        },
-        "magical": {
-          "bonus": 0,
-          "dice": []
-        }
-      }
+      "triggers": [],
+      "areas": []
     },
-    "motivesAndTactics": "",
-    "attribution": {},
+    "attribution": {
+      "source": "I Wish",
+      "page": null,
+      "artist": "",
+      "srd": false
+    },
     "size": "large",
+    "advantageSources": [],
+    "disadvantageSources": [],
     "criticalThreshold": 20,
-    "rules": {
-      "conditionImmunities": {
-        "hidden": false,
-        "restrained": false,
-        "vulnerable": false
-      },
-      "damageReduction": {
-        "thresholdImmunities": {
-          "minor": false
-        },
-        "reduceSeverity": {
-          "magical": 0,
-          "physical": 0
-        }
-      }
-    }
+    "typeData": null
   },
   "prototypeToken": {
     "name": "Crystal Egg",
@@ -269,9 +237,9 @@
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.4.4",
+    "systemVersion": "2.14.1",
     "createdTime": 1754848550871,
     "modifiedTime": 1767898167816,
     "lastModifiedBy": "YUtlcC1DVzkirPaJ"

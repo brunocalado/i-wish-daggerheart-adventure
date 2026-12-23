@@ -21,7 +21,6 @@
         "isReversed": true
       }
     },
-    "motivesAndTactics": "Survive the curse.",
     "resistance": {
       "physical": {
         "resistance": false,
@@ -36,7 +35,6 @@
     },
     "type": "social",
     "notes": "",
-    "hordeHp": 1,
     "experiences": {
       "5cbm0DMiWxo6300c": {
         "name": "Shrewd Negotiator",
@@ -44,34 +42,9 @@
         "description": ""
       }
     },
-    "bonuses": {
-      "roll": {
-        "attack": {
-          "bonus": 0,
-          "dice": []
-        },
-        "action": {
-          "bonus": 0,
-          "dice": []
-        },
-        "reaction": {
-          "bonus": 0,
-          "dice": []
-        }
-      },
-      "damage": {
-        "physical": {
-          "bonus": 0,
-          "dice": []
-        },
-        "magical": {
-          "bonus": 0,
-          "dice": []
-        }
-      }
-    },
     "tier": 1,
     "description": "<p>A finely dressed trader with a keen eye for financial gain.</p>",
+    "motivesAndTactics": "Survive the curse.",
     "attack": {
       "name": "Dagger",
       "roll": {
@@ -90,38 +63,39 @@
         "useDefault": false
       },
       "damage": {
-        "parts": [
-          {
-            "value": {
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              },
-              "dice": "d4",
-              "bonus": 1,
-              "multiplier": "flat",
-              "flatMultiplier": 1
+        "main": {
+          "value": {
+            "custom": {
+              "enabled": false,
+              "formula": ""
             },
-            "applyTo": "hitPoints",
-            "type": [
-              "physical"
-            ],
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+            "dice": "d4",
+            "bonus": 1,
+            "multiplier": "flat",
+            "flatMultiplier": 1
+          },
+          "applyTo": "hitPoints",
+          "type": [
+            "physical"
+          ],
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "fullRestore": false,
+          "itemId": null
+        },
+        "resources": {}
       },
       "img": "icons/weapons/daggers/dagger-bone-engraved-black.webp",
       "_id": "GDnabdrZLEWtpeyE",
@@ -147,40 +121,34 @@
         "difficulty": null,
         "damageMod": "none"
       },
-      "range": "",
+      "range": "melee",
       "baseAction": false,
       "originItem": {
         "type": "itemCollection"
-      }
-    },
-    "attribution": {},
-    "size": "medium",
-    "criticalThreshold": 20,
-    "rules": {
-      "conditionImmunities": {
-        "hidden": false,
-        "restrained": false,
-        "vulnerable": false
       },
-      "damageReduction": {
-        "thresholdImmunities": {
-          "minor": false
-        },
-        "reduceSeverity": {
-          "magical": 0,
-          "physical": 0
-        }
-      }
-    }
+      "triggers": [],
+      "areas": []
+    },
+    "attribution": {
+      "source": "I Wish",
+      "page": null,
+      "artist": "",
+      "srd": false
+    },
+    "size": "medium",
+    "advantageSources": [],
+    "disadvantageSources": [],
+    "criticalThreshold": 20,
+    "typeData": null
   },
   "flags": {},
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.4.4",
+    "systemVersion": "2.14.1",
     "createdTime": 1754832535537,
     "modifiedTime": 1767898167816,
     "lastModifiedBy": "YUtlcC1DVzkirPaJ"
@@ -287,29 +255,21 @@
       "_id": "3Fwj28UxUcdMifoi",
       "img": "icons/skills/social/diplomacy-handshake.webp",
       "system": {
-        "description": "<p>A PC who succeeds on a Presence Roll against the Merchant gains a discount on purchases. A PC who fails on a Presence Roll against the Merchant must pay more and has disadvantage on future Presence Rolls against the Merchant.</p>",
+        "description": "<p>A PC who succeeds on a Presence Roll against the @Lookup[@name] gains a discount on purchases. A PC who fails on a Presence Roll against the @Lookup[@name] must pay more and has disadvantage on future Presence Rolls against the @Lookup[@name].</p>",
         "resource": null,
         "actions": {},
-        "originItemType": null,
         "attribution": {},
-        "multiclassOrigin": false,
-        "featureForm": "passive"
+        "gmNotes": "",
+        "featureForm": "passive",
+        "granter": null,
+        "actorResources": []
       },
       "effects": [],
       "folder": null,
       "sort": 0,
       "flags": {},
       "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "daggerheart",
-        "systemVersion": "1.0.0",
-        "lastModifiedBy": null
-      },
-      "ownership": {
-        "default": 0
+        "compendiumSource": null
       },
       "_key": "!actors.items!xvn1B3SOZWipkvlz.3Fwj28UxUcdMifoi"
     },
@@ -319,14 +279,14 @@
       "_id": "Ksdgov6mYg7Og2ys",
       "img": "icons/skills/social/trading-justice-scale-yellow.webp",
       "system": {
-        "description": "<p>When a PC rolls a 14 or lower on a Presence Roll made against the Merchant, they must mark a Stress.</p>",
+        "description": "<p>When a PC rolls a 14 or lower on a Presence Roll made against the @Lookup[@name], they must mark a Stress.</p>",
         "resource": null,
         "actions": {
           "sTHDvAggf1nUX4Ai": {
             "type": "damage",
             "_id": "sTHDvAggf1nUX4Ai",
             "systemPath": "actions",
-            "description": "<p>When a PC rolls a 14 or lower on a Presence Roll made against the Merchant, they must mark a Stress.</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
             "cost": [],
@@ -337,8 +297,9 @@
               "consumeOnSuccess": false
             },
             "damage": {
-              "parts": [
-                {
+              "main": null,
+              "resources": {
+                "stress": {
                   "value": {
                     "custom": {
                       "enabled": true,
@@ -352,21 +313,11 @@
                   "applyTo": "stress",
                   "base": false,
                   "resultBased": false,
-                  "valueAlt": {
-                    "multiplier": "prof",
-                    "flatMultiplier": 1,
-                    "dice": "d6",
-                    "bonus": null,
-                    "custom": {
-                      "enabled": false,
-                      "formula": ""
-                    }
-                  },
-                  "type": []
+                  "valueAlt": null,
+                  "fullRestore": false,
+                  "itemId": null
                 }
-              ],
-              "includeBase": false,
-              "direct": false
+              }
             },
             "target": {
               "type": "any",
@@ -379,29 +330,23 @@
             "baseAction": false,
             "originItem": {
               "type": "itemCollection"
-            }
+            },
+            "triggers": [],
+            "areas": []
           }
         },
-        "originItemType": null,
         "attribution": {},
-        "multiclassOrigin": false,
-        "featureForm": "passive"
+        "gmNotes": "",
+        "featureForm": "passive",
+        "granter": null,
+        "actorResources": []
       },
       "effects": [],
       "folder": null,
       "sort": 0,
       "flags": {},
       "_stats": {
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null,
-        "coreVersion": "13.347",
-        "systemId": "daggerheart",
-        "systemVersion": "1.0.0",
-        "lastModifiedBy": null
-      },
-      "ownership": {
-        "default": 0
+        "compendiumSource": null
       },
       "_key": "!actors.items!xvn1B3SOZWipkvlz.Ksdgov6mYg7Og2ys"
     }

@@ -21,7 +21,6 @@
         "isReversed": true
       }
     },
-    "motivesAndTactics": "To save up a good amount of money for retirement, to cheat death.",
     "resistance": {
       "physical": {
         "resistance": false,
@@ -36,7 +35,6 @@
     },
     "type": "bruiser",
     "notes": "",
-    "hordeHp": 1,
     "experiences": {
       "nPvOtBG3OpbU2rFU": {
         "name": "Keen Senses",
@@ -49,34 +47,9 @@
         "value": 3
       }
     },
-    "bonuses": {
-      "roll": {
-        "attack": {
-          "bonus": 0,
-          "dice": []
-        },
-        "action": {
-          "bonus": 0,
-          "dice": []
-        },
-        "reaction": {
-          "bonus": 0,
-          "dice": []
-        }
-      },
-      "damage": {
-        "physical": {
-          "bonus": 0,
-          "dice": []
-        },
-        "magical": {
-          "bonus": 0,
-          "dice": []
-        }
-      }
-    },
     "tier": 1,
     "description": "<p>A well-trained guard who has faced deadly combat. A natural-born leader.</p>",
+    "motivesAndTactics": "To save up a good amount of money for retirement, to cheat death.",
     "attack": {
       "roll": {
         "bonus": 4,
@@ -97,38 +70,39 @@
       "img": "icons/weapons/swords/greatsword-guard-gold-worn.webp",
       "range": "veryClose",
       "damage": {
-        "parts": [
-          {
-            "value": {
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              },
-              "dice": "d12",
-              "bonus": 2,
-              "multiplier": "flat",
-              "flatMultiplier": 1
+        "main": {
+          "value": {
+            "custom": {
+              "enabled": false,
+              "formula": ""
             },
-            "applyTo": "hitPoints",
-            "type": [
-              "physical"
-            ],
-            "resultBased": false,
-            "valueAlt": {
-              "multiplier": "prof",
-              "flatMultiplier": 1,
-              "dice": "d6",
-              "bonus": null,
-              "custom": {
-                "enabled": false,
-                "formula": ""
-              }
-            },
-            "base": false
-          }
-        ],
-        "includeBase": false,
-        "direct": false
+            "dice": "d12",
+            "bonus": 2,
+            "multiplier": "flat",
+            "flatMultiplier": 1
+          },
+          "applyTo": "hitPoints",
+          "type": [
+            "physical"
+          ],
+          "resultBased": false,
+          "valueAlt": {
+            "multiplier": "prof",
+            "flatMultiplier": 1,
+            "dice": "d6",
+            "bonus": null,
+            "custom": {
+              "enabled": false,
+              "formula": ""
+            }
+          },
+          "base": false,
+          "includeBase": false,
+          "direct": false,
+          "fullRestore": false,
+          "itemId": null
+        },
+        "resources": {}
       },
       "_id": "hxo0sHUxZgH8uDTg",
       "systemPath": "actions",
@@ -156,36 +130,30 @@
       "baseAction": false,
       "originItem": {
         "type": "itemCollection"
-      }
-    },
-    "attribution": {},
-    "size": "medium",
-    "criticalThreshold": 19,
-    "rules": {
-      "conditionImmunities": {
-        "hidden": false,
-        "restrained": false,
-        "vulnerable": false
       },
-      "damageReduction": {
-        "thresholdImmunities": {
-          "minor": false
-        },
-        "reduceSeverity": {
-          "magical": 0,
-          "physical": 0
-        }
-      }
-    }
+      "triggers": [],
+      "areas": []
+    },
+    "attribution": {
+      "source": "I Wish",
+      "page": null,
+      "artist": "",
+      "srd": false
+    },
+    "size": "medium",
+    "advantageSources": [],
+    "disadvantageSources": [],
+    "criticalThreshold": 19,
+    "typeData": null
   },
   "flags": {},
   "_stats": {
     "compendiumSource": null,
     "duplicateSource": null,
     "exportSource": null,
-    "coreVersion": "13.351",
+    "coreVersion": "14.371",
     "systemId": "daggerheart",
-    "systemVersion": "1.4.4",
+    "systemVersion": "2.14.1",
     "createdTime": 1754832535537,
     "modifiedTime": 1767898167816,
     "lastModifiedBy": "YUtlcC1DVzkirPaJ"
@@ -292,17 +260,26 @@
       "_id": "tyGgOqQzDSIypoMz",
       "img": "icons/skills/melee/strike-sword-dagger-runes-gold.webp",
       "system": {
-        "description": "<p>Mark a Stress to make an attack against all targets in Very Close range.</p>",
+        "description": "<p><strong>Mark a Stress</strong> to make an attack against all targets in Very Close range.</p>",
         "resource": null,
         "actions": {
           "mlPgZJNL2TjykjUb": {
             "type": "attack",
             "_id": "mlPgZJNL2TjykjUb",
             "systemPath": "actions",
-            "description": "<p>Make a standard attack against a target. On a success, <strong>mark a Stress</strong> to Taunt the target until their next successful attack. The next time the Taunted target attacks, they have disadvantage against targets other than the Weaponmaster.</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "action",
-            "cost": [],
+            "cost": [
+              {
+                "scalable": false,
+                "key": "stress",
+                "value": 1,
+                "step": null,
+                "itemId": null,
+                "consumeOnSuccess": false
+              }
+            ],
             "uses": {
               "value": null,
               "max": "",
@@ -310,49 +287,45 @@
               "consumeOnSuccess": false
             },
             "damage": {
-              "parts": [
-                {
-                  "value": {
-                    "custom": {
-                      "enabled": false,
-                      "formula": ""
-                    },
-                    "flatMultiplier": 1,
-                    "dice": "d12",
-                    "bonus": 2,
-                    "multiplier": "flat"
+              "main": {
+                "value": {
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
                   },
-                  "applyTo": "hitPoints",
-                  "type": [
-                    "physical"
-                  ],
-                  "base": false,
-                  "resultBased": false,
-                  "valueAlt": {
-                    "multiplier": "prof",
-                    "flatMultiplier": 1,
-                    "dice": "d6",
-                    "bonus": null,
-                    "custom": {
-                      "enabled": false,
-                      "formula": ""
-                    }
+                  "flatMultiplier": 1,
+                  "dice": "d12",
+                  "bonus": 2,
+                  "multiplier": "flat"
+                },
+                "applyTo": "hitPoints",
+                "type": [
+                  "physical"
+                ],
+                "base": false,
+                "resultBased": false,
+                "valueAlt": {
+                  "multiplier": "prof",
+                  "flatMultiplier": 1,
+                  "dice": "d6",
+                  "bonus": null,
+                  "custom": {
+                    "enabled": false,
+                    "formula": ""
                   }
-                }
-              ],
-              "includeBase": false,
-              "direct": false
+                },
+                "includeBase": false,
+                "direct": false,
+                "fullRestore": false,
+                "itemId": null
+              },
+              "resources": {}
             },
             "target": {
               "type": "any",
-              "amount": 1
+              "amount": null
             },
-            "effects": [
-              {
-                "_id": "j2jYmYbtWXvq32yX",
-                "onSave": false
-              }
-            ],
+            "effects": [],
             "roll": {
               "type": "attack",
               "trait": null,
@@ -379,58 +352,17 @@
             "baseAction": false,
             "originItem": {
               "type": "itemCollection"
-            }
+            },
+            "triggers": [],
+            "areas": []
           }
         },
         "originItemType": null,
         "attribution": {},
         "multiclassOrigin": false,
-        "featureForm": "passive"
+        "featureForm": "action"
       },
-      "effects": [
-        {
-          "name": "Taunted",
-          "img": "icons/skills/melee/strike-sword-dagger-runes-gold.webp",
-          "origin": "Compendium.daggerheart.adversaries.Actor.ZNbQ2jg35LG4t9eH.Item.tyGgOqQzDSIypoMz",
-          "transfer": false,
-          "_id": "j2jYmYbtWXvq32yX",
-          "type": "base",
-          "system": {
-            "rangeDependence": {
-              "enabled": false,
-              "type": "withinRange",
-              "target": "hostile",
-              "range": "melee"
-            }
-          },
-          "changes": [],
-          "disabled": false,
-          "duration": {
-            "startTime": null,
-            "combat": null,
-            "seconds": null,
-            "rounds": null,
-            "turns": null,
-            "startRound": null,
-            "startTurn": null
-          },
-          "description": "<p>The next time the Taunted target attacks, they have disadvantage against targets other than the Weaponmaster.</p>",
-          "tint": "#ffffff",
-          "statuses": [],
-          "sort": 0,
-          "flags": {},
-          "_stats": {
-            "coreVersion": "13.347",
-            "systemId": "daggerheart",
-            "systemVersion": "1.0.0",
-            "lastModifiedBy": null,
-            "compendiumSource": null,
-            "duplicateSource": null,
-            "exportSource": null
-          },
-          "_key": "!actors.items.effects!9asyHV8Upl2xLjSa.tyGgOqQzDSIypoMz.j2jYmYbtWXvq32yX"
-        }
-      ],
+      "effects": [],
       "folder": null,
       "sort": 0,
       "flags": {},
@@ -454,7 +386,7 @@
       "_id": "SsgN2qSYpQLR43Cz",
       "img": "icons/skills/movement/arrows-up-trio-red.webp",
       "system": {
-        "description": "<p><strong>Spend 2 Fear</strong> to spotlight the @Lookup[@name] and up to <strong>2d4</strong> allies within Far range.</p><p>@Template[type:emanation|range:f]</p>",
+        "description": "<p><strong>Spend 2 Fear</strong> to spotlight the @Lookup[@name] and up to <strong>2d4</strong> allies within Far range.</p>",
         "resource": null,
         "actions": {
           "lI0lnRb3xrUjqIYX": {
@@ -481,9 +413,8 @@
               "consumeOnSuccess": false
             },
             "damage": {
-              "parts": [],
-              "includeBase": false,
-              "direct": false
+              "main": null,
+              "resources": {}
             },
             "target": {
               "type": "any",
@@ -513,32 +444,35 @@
             "name": "Rally",
             "img": "icons/skills/movement/arrows-up-trio-red.webp",
             "range": "",
+            "areas": [
+              {
+                "name": "Rally Guards",
+                "type": "placed",
+                "shape": "emanation",
+                "size": "far",
+                "effects": [],
+                "hasHole": false
+              }
+            ],
             "baseAction": false,
             "originItem": {
               "type": "itemCollection"
-            }
+            },
+            "triggers": []
           }
         },
-        "originItemType": null,
         "featureForm": "action",
         "attribution": {},
-        "multiclassOrigin": false
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": []
       },
       "effects": [],
       "folder": null,
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "13.351",
-        "systemId": "daggerheart",
-        "systemVersion": "1.4.4",
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      },
-      "ownership": {
-        "default": 0
+        "compendiumSource": null
       },
       "_key": "!actors.items!9asyHV8Upl2xLjSa.SsgN2qSYpQLR43Cz"
     },
@@ -548,7 +482,7 @@
       "_id": "YeJ7eJVCKsRxG8mk",
       "img": "icons/skills/ranged/target-bullseye-arrow-blue.webp",
       "system": {
-        "description": "<p><em>Countdown (5)</em>. When the @Lookup[@name] is in the spotlight for the first time, activate the countdown. It ticks down when a PC makes an attack roll. When it triggers, all Archer Guards within Far range make a standard attack with advantage against the nearest target within their range. If any attacks succeed on the same target, combine their damage.</p><p>@Template[type:emanation|range:f]</p>",
+        "description": "<p><em>Countdown (5)</em>. When the @Lookup[@name] is in the spotlight for the first time, activate the countdown. It ticks down when a PC makes an attack roll. When it triggers, all Archer Guards within Far range make a standard attack with advantage against the nearest target within their range. If any attacks succeed on the same target, combine their damage.</p>",
         "resource": null,
         "actions": {
           "xyhaCmPGiVMsTViH": {
@@ -572,7 +506,6 @@
               {
                 "name": "On My Signal",
                 "type": "encounter",
-                "defaultOwnership": -1,
                 "img": "icons/skills/ranged/target-bullseye-arrow-blue.webp",
                 "progress": {
                   "looping": "noLooping",
@@ -581,35 +514,39 @@
                   "startFormula": "5",
                   "current": 1
                 },
-                "ownership": {}
+                "ownership": {},
+                "hidden": null
               }
             ],
             "name": "Start Countdown",
             "img": "icons/skills/ranged/target-bullseye-arrow-blue.webp",
             "range": "",
-            "baseAction": false
+            "areas": [
+              {
+                "name": "On My Signal",
+                "type": "placed",
+                "shape": "emanation",
+                "size": "far",
+                "effects": [],
+                "hasHole": false
+              }
+            ],
+            "baseAction": false,
+            "triggers": []
           }
         },
-        "originItemType": null,
         "featureForm": "reaction",
         "attribution": {},
-        "multiclassOrigin": false
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": []
       },
       "effects": [],
       "folder": null,
       "sort": 0,
       "flags": {},
       "_stats": {
-        "coreVersion": "13.351",
-        "systemId": "daggerheart",
-        "systemVersion": "1.4.4",
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      },
-      "ownership": {
-        "default": 0
+        "compendiumSource": null
       },
       "_key": "!actors.items!9asyHV8Upl2xLjSa.YeJ7eJVCKsRxG8mk"
     },
@@ -619,16 +556,7 @@
       "img": "icons/magic/life/cross-beam-green.webp",
       "system": {
         "description": "<p>Once per scene, spend a Fear to clear 2 HP and 2 Stress.</p>",
-        "resource": {
-          "type": "simple",
-          "value": 1,
-          "max": "1",
-          "icon": "fa-solid fa-heart-pulse",
-          "recovery": null,
-          "progression": "increasing",
-          "diceStates": {},
-          "dieFaces": "d4"
-        },
+        "resource": null,
         "actions": {
           "WQ067ZFiG2QMBo2n": {
             "type": "healing",
@@ -645,25 +573,18 @@
                 "scalable": false,
                 "step": null,
                 "consumeOnSuccess": false
-              },
-              {
-                "key": "resource",
-                "itemId": "UsC0vtOBbf9Kut4v",
-                "value": 1,
-                "scalable": false,
-                "step": null,
-                "consumeOnSuccess": false
               }
             ],
             "uses": {
               "value": null,
-              "max": "",
-              "recovery": null,
+              "max": "1",
+              "recovery": "scene",
               "consumeOnSuccess": false
             },
             "damage": {
-              "parts": [
-                {
+              "main": null,
+              "resources": {
+                "hitPoints": {
                   "value": {
                     "custom": {
                       "enabled": true,
@@ -687,9 +608,11 @@
                       "formula": ""
                     }
                   },
-                  "type": []
+                  "type": [],
+                  "fullRestore": false,
+                  "itemId": null
                 },
-                {
+                "stress": {
                   "value": {
                     "custom": {
                       "enabled": true,
@@ -713,11 +636,11 @@
                       "formula": ""
                     }
                   },
-                  "type": []
+                  "type": [],
+                  "fullRestore": false,
+                  "itemId": null
                 }
-              ],
-              "includeBase": false,
-              "direct": false
+              }
             },
             "target": {
               "type": "self",
@@ -745,7 +668,9 @@
             "baseAction": false,
             "originItem": {
               "type": "itemCollection"
-            }
+            },
+            "triggers": [],
+            "areas": []
           }
         },
         "originItemType": null,
@@ -785,16 +710,17 @@
     {
       "name": "Momentum",
       "type": "feature",
+      "_id": "erlvGqAfmpOFEsVW",
       "img": "icons/skills/melee/strike-weapons-orange.webp",
       "system": {
-        "description": "<p>When the Bear makes a successful attack against a PC, you gain a Fear.</p>",
+        "description": "<p>When the @Lookup[@name] makes a successful attack against a PC, you gain a Fear.</p>",
         "resource": null,
         "actions": {
-          "ZQHGR0IweeWBLokB": {
+          "tD1hAwP6scxXrouw": {
             "type": "healing",
-            "_id": "ZQHGR0IweeWBLokB",
+            "_id": "tD1hAwP6scxXrouw",
             "systemPath": "actions",
-            "description": "<p>When the Bear makes a successful attack against a PC, you gain a Fear.</p>",
+            "description": "",
             "chatDisplay": true,
             "actionType": "reaction",
             "cost": [],
@@ -805,8 +731,9 @@
               "consumeOnSuccess": false
             },
             "damage": {
-              "parts": [
-                {
+              "main": null,
+              "resources": {
+                "fear": {
                   "value": {
                     "custom": {
                       "enabled": true,
@@ -820,21 +747,11 @@
                   "applyTo": "fear",
                   "base": false,
                   "resultBased": false,
-                  "valueAlt": {
-                    "multiplier": "prof",
-                    "flatMultiplier": 1,
-                    "dice": "d6",
-                    "bonus": null,
-                    "custom": {
-                      "enabled": false,
-                      "formula": ""
-                    }
-                  },
-                  "type": []
+                  "valueAlt": null,
+                  "fullRestore": false,
+                  "itemId": null
                 }
-              ],
-              "includeBase": false,
-              "direct": false
+              }
             },
             "target": {
               "type": "any",
@@ -862,54 +779,38 @@
             "baseAction": false,
             "originItem": {
               "type": "itemCollection"
-            }
+            },
+            "triggers": [],
+            "areas": []
           }
         },
-        "originItemType": null,
         "featureForm": "reaction",
         "attribution": {},
-        "multiclassOrigin": false
+        "gmNotes": "",
+        "granter": null,
+        "actorResources": []
       },
-      "folder": "b9n5McX8Soc9OBhw",
       "effects": [],
-      "flags": {
-        "importedFrom": {
-          "compendium": "daggerheart.adversaries",
-          "adversary": "Bear",
-          "tier": 1,
-          "type": "Bruiser",
-          "customTag": "Core",
-          "originalId": "4hJbq9WCwJn78frt",
-          "isSpecialCase": false
-        }
-      },
-      "_id": "erlvGqAfmpOFEsVW",
+      "folder": null,
       "sort": 0,
+      "flags": {},
       "_stats": {
-        "coreVersion": "13.351",
-        "systemId": "daggerheart",
-        "systemVersion": "1.4.4",
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      },
-      "ownership": {
-        "default": 0
+        "compendiumSource": null
       },
       "_key": "!actors.items!9asyHV8Upl2xLjSa.erlvGqAfmpOFEsVW"
     },
     {
       "name": "Relentless (2)",
       "type": "feature",
+      "_id": "9dev5emvbL3ZUzHg",
       "img": "icons/magic/unholy/silhouette-evil-horned-giant.webp",
       "system": {
         "description": "<p>The @Lookup[@name] can be spotlighted up to two times per GM turn. Spend Fear as usual to spotlight them.</p>",
         "resource": null,
         "actions": {
-          "IACoLeO6VmnK0qkW": {
+          "lfYFbb71wWaR8DJs": {
             "type": "effect",
-            "_id": "IACoLeO6VmnK0qkW",
+            "_id": "lfYFbb71wWaR8DJs",
             "systemPath": "actions",
             "description": "",
             "chatDisplay": true,
@@ -941,40 +842,23 @@
             "baseAction": false,
             "originItem": {
               "type": "itemCollection"
-            }
+            },
+            "triggers": [],
+            "areas": []
           }
         },
-        "originItemType": null,
         "attribution": {},
-        "multiclassOrigin": false,
-        "featureForm": "passive"
+        "gmNotes": "",
+        "featureForm": "passive",
+        "granter": null,
+        "actorResources": []
       },
-      "folder": "CfdALZUGC4pOl4uh",
       "effects": [],
-      "flags": {
-        "importedFrom": {
-          "compendium": "daggerheart.adversaries",
-          "adversary": "Zombie Legion",
-          "tier": 4,
-          "type": "Horde",
-          "customTag": "Core",
-          "originalId": "fCYLZKeTn0YSpVDI",
-          "isSpecialCase": false
-        }
-      },
-      "_id": "9dev5emvbL3ZUzHg",
+      "folder": null,
       "sort": 0,
+      "flags": {},
       "_stats": {
-        "coreVersion": "13.351",
-        "systemId": "daggerheart",
-        "systemVersion": "1.4.4",
-        "lastModifiedBy": null,
-        "compendiumSource": null,
-        "duplicateSource": null,
-        "exportSource": null
-      },
-      "ownership": {
-        "default": 0
+        "compendiumSource": null
       },
       "_key": "!actors.items!9asyHV8Upl2xLjSa.9dev5emvbL3ZUzHg"
     }
